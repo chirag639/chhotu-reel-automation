@@ -1,0 +1,63 @@
+name: Post episode
+on:
+  schedule:
+    - cron: '40 6 * * *'
+    - cron: '40 13 * * *'
+    - cron: '20 7 * * *'
+    - cron: '20 14 * * *'
+    - cron: '5 18 31 12 *'
+    - cron: '35 18 31 12 *'
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: 'Episode id, jaise D03-PM (khali = jo abhi due hai)'
+        required: false
+        default: ''
+      post_now:
+        description: 'Turant post karo'
+        type: boolean
+        default: false
+      force:
+        description: 'Dobara banao/post karo'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: chhotu-state
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - run: |
+          git config user.name "chhotu-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Make video + post to Instagram
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GH_TOKEN: ${{ github.token }}
+          IN_EPISODE: ${{ inputs.episode }}
+          IN_NOW: ${{ inputs.post_now }}
+          IN_FORCE: ${{ inputs.force }}
+        run: |
+          ARGS=()
+          if [ -n "$IN_EPISODE" ]; then ARGS+=(--episode "$IN_EPISODE"); fi
+          if [ "$IN_NOW" = "true" ]; then ARGS+=(--now); fi
+          if [ "$IN_FORCE" = "true" ]; then ARGS+=(--force); fi
+          python -m automation.run post "${ARGS[@]}"
+      - name: Save dashboard
+        if: always()
+        run: |
+          python -m automation.run dashboard || true
+          git add docs && git commit -m "dashboard [skip ci]" || true
+          git pull --rebase -X ours origin main || true
+          git push origin HEAD:main || true
