@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chhotu Automation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: mission control for a cartoon series — playful but precise
+   IDEA: the night-gate from the reels: a locked "1 JANUARY" gate with a key meter
+   PICTURE: gate + countdown + 26-piece key track as the header
+   COLOUR/TYPE: night purple, gold accent, pink for alerts; Baloo 2 + Inter
+   LAYOUT: status first, then live run, timeline, team, log */
+:root{--bg:#120725;--bg2:#1d0d3a;--card:#24124a;--line:#3b2366;--ink:#f4ecff;--mute:#b6a6d8;--gold:#ffd23f;--pink:#ff4fa3;--cyan:#3ad1ff;--green:#4ade80;--red:#ff5c7a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#3a1a6e 0,var(--bg) 60%) fixed;color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cyan)}
+h1,h2,.big{font-family:'Baloo 2',Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:24px;margin:0 0 12px}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+.card{background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:18px;padding:16px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:3px 10px;font-size:12px;font-weight:700;background:#2e1a57;color:var(--mute);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 14px;border-radius:12px;background:#33205f;color:var(--ink);text-decoration:none;font-weight:700;border:1px solid var(--line)}
+.btn.gold{background:var(--gold);color:#241040;border:0}
+section{margin-top:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:stretch}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+.gate{position:relative;border-radius:20px;overflow:hidden;background:linear-gradient(#0a0420,#341062 70%,#4a1780);min-height:250px;border:1px solid var(--line)}
+.gate svg{position:absolute;inset:0;width:100%;height:100%}
+.gate .sign{position:absolute;left:50%;top:22%;transform:translateX(-50%);background:#2a0828;border:4px solid var(--gold);border-radius:14px;padding:6px 18px;text-align:center;box-shadow:0 0 30px #ff4fa366}
+.gate .sign b{display:block;font:800 30px/1 'Baloo 2',sans-serif;color:#fff3c4}
+.gate .sign i{font:800 14px/1.2 Inter;color:var(--pink);letter-spacing:.15em;font-style:normal}
+.gate .cd{position:absolute;left:0;right:0;bottom:14px;text-align:center}
+.gate .cd .big{font-size:34px;color:#fff}
+.keys{display:grid;grid-template-columns:repeat(26,minmax(0,1fr));gap:3px;margin-top:10px}
+.keys span{height:12px;border-radius:3px;background:#3a2660}
+.keys span.on{background:var(--gold);box-shadow:0 0 8px #ffd23f88}
+.next .big{font-size:28px}
+.stat{flex:1 1 120px;background:#1b0c36;border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.stat .v{font:800 26px/1 'Baloo 2';color:var(--gold)}
+.stat .l{color:var(--mute);font-size:12px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--mute);display:inline-block}
+.dot.live{background:var(--green);box-shadow:0 0 0 0 #4ade80;animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #4ade8099}100%{box-shadow:0 0 0 12px #4ade8000}}
+</style>
+<div class="wrap">
+  <div class="row" style="justify-content:space-between;margin-bottom:12px">
+    <div>
+      <h1 style="font-size:30px">Chhotu vs 10,000 Monsters</h1>
+      <div style="color:var(--mute)">Instagram automation · roz 12:30 PM + 7:30 PM · 1 Jan ko gate open</div>
+    </div>
+    <div class="row"><span class="dot" id="ldot"></span><span id="upd" class="pill">loading…</span></div>
+  </div>
+  <div class="hero">
+    <div class="gate" aria-label="1 January gate">
+      <svg viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs><pattern id="bars" width="14" height="10" patternUnits="userSpaceOnUse"><rect x="3" width="6" height="10" fill="#d8d8e6"/></pattern></defs>
+        <circle cx="530" cy="40" r="22" fill="#ece6f7"/>
+        <g id="stars"></g>
+        <rect x="0" y="70" width="600" height="150" fill="url(#bars)" opacity=".55"/>
+        <rect x="0" y="66" width="600" height="8" fill="#f2c14e"/><rect x="0" y="214" width="600" height="8" fill="#f2c14e"/>
+        <g fill="#f2c14e"><rect x="-6" y="56" width="14" height="170" rx="5"/><rect x="146" y="56" width="14" height="170" rx="5"/><rect x="296" y="56" width="14" height="170" rx="5"/><rect x="446" y="56" width="14" height="170" rx="5"/><rect x="592" y="56" width="14" height="170" rx="5"/></g>
+        <g transform="translate(278 150)"><path d="M10 0 v-12 a14 14 0 0 1 28 0 v12" fill="none" stroke="#e8c35a" stroke-width="7"/><rect x="0" y="0" width="48" height="40" rx="8" fill="#f5c542"/><circle cx="24" cy="18" r="5" fill="#3a2a08"/></g>
+      </svg>
+      <div class="sign"><b>1 JANUARY</b><i>GATE OPEN</i></div>
+      <div class="cd"><div class="big" id="gatecd">—</div><div style="color:#e9d8ff;font-size:13px">gate khulne mein</div></div>
+    </div>
+    <div class="card next">
+      <div class="row" style="justify-content:space-between"><span class="pill" id="nextst">next post</span><span class="pill" id="acct">Instagram: …</span></div>
+      <div style="margin-top:10px;color:var(--mute)">Agla episode</div>
+      <div class="big" id="nexttitle">—</div>
+      <div id="nexttime" style="color:var(--mute)"></div>
+      <div class="big" id="nextcd" style="color:var(--gold);font-size:40px;margin-top:6px">—</div>
+      <div style="margin-top:8px;color:var(--mute);font-size:13px">Chaabi ke tukde <b id="keystxt" style="color:var(--gold)">0/26</b></div>
+      <div class="keys" id="keys"></div>
+    </div>
+  </div>
+  <section class="row" id="stats"></section>
+</div>
+
+<style>
+.runs .run{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.runs .run:first-child{border-top:0}
+.st{font-size:12px;font-weight:800;border-radius:8px;padding:3px 8px;white-space:nowrap}
+.s-ok{background:#123d2a;color:var(--green)}.s-bad{background:#4a1024;color:var(--red)}.s-run{background:#13324a;color:var(--cyan)}.s-wait{background:#3b2f10;color:var(--gold)}
+.steps{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}
+.steps span{font-size:11px;padding:2px 8px;border-radius:99px;background:#2a1850;color:var(--mute)}
+.steps span.cur{background:var(--cyan);color:#06202e;font-weight:700}.steps span.done{color:var(--green)}
+</style>
+<div class="wrap">
+  <section class="card">
+    <div class="row" style="justify-content:space-between"><h2>Abhi kya chal raha hai</h2>
+      <div class="row">
+        <a class="btn gold" id="runpost" target="_blank" rel="noopener">▶ Abhi post karo</a>
+        <a class="btn" id="runprev" target="_blank" rel="noopener">Preview banao</a>
+        <a class="btn" id="runsync" target="_blank" rel="noopener">Comments sync</a>
+      </div>
+    </div>
+    <div class="runs" id="runs"><div style="color:var(--mute)">GitHub runs load ho rahe hain…</div></div>
+  </section>
+</div>
+
+<style>
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+.tabs button{min-height:38px;border-radius:99px;border:1px solid var(--line);background:#1b0c36;color:var(--ink);padding:6px 14px;font:700 13px Inter;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--gold);color:#241040;border-color:var(--gold)}
+.eps{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:12px}
+.ep{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;background:#1b0c36;border:1px solid var(--line);border-radius:14px;padding:10px}
+.ep .th{width:72px;height:128px;border-radius:10px;background:#2a1850 center/cover no-repeat;display:grid;place-items:center;color:var(--mute);font:800 13px 'Baloo 2'}
+.ep h3{margin:2px 0;font:700 15px/1.25 Inter}
+.ep .meta{color:var(--mute);font-size:12px}
+.ep .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.ep .acts a{font-size:12px;font-weight:700;padding:4px 8px;border-radius:8px;background:#2e1a57;text-decoration:none}
+.ep .err{color:var(--red);font-size:12px;margin-top:4px;overflow-wrap:anywhere}
+.st-posted{background:#123d2a;color:var(--green)}.st-failed{background:#4a1024;color:var(--red)}.st-rendering,.st-posting{background:#13324a;color:var(--cyan)}
+.st-ready{background:#3b2f10;color:var(--gold)}.st-scheduled{background:#2a1850;color:var(--mute)}.st-missed{background:#2a1424;color:#c38}
+</style>
+<div class="wrap">
+  <section class="card">
+    <div class="row" style="justify-content:space-between"><h2>Season ke episodes</h2><span class="pill" id="epcount"></span></div>
+    <div class="tabs" role="tablist" id="tabs">
+      <button aria-pressed="true" data-f="today">Aaj + kal</button><button aria-pressed="false" data-f="up">Aane wale</button>
+      <button aria-pressed="false" data-f="posted">Posted</button><button aria-pressed="false" data-f="problem">Problem</button><button aria-pressed="false" data-f="all">Sab</button>
+    </div>
+    <div class="eps" id="eps"></div>
+  </section>
+</div>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.team li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
+.team ol{list-style:none;margin:0;padding:0;max-height:440px;overflow:auto}
+.team .n{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.team .r{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#33205f;font-weight:800;font-size:12px}
+.team li:nth-child(1) .r{background:var(--gold);color:#241040}.team li:nth-child(2) .r{background:#d9dde6;color:#241040}.team li:nth-child(3) .r{background:#e09a5b;color:#241040}
+.log{max-height:440px;overflow:auto;font-size:13px}
+.log div{padding:6px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.log time{color:var(--mute);font-size:11px;display:block}
+.log .warn{color:var(--gold)}.log .error{color:var(--red)}
+</style>
+<div class="wrap">
+  <div class="two">
+    <section class="card team"><div class="row" style="justify-content:space-between"><h2>Team Chhotu</h2><span class="pill" id="teamn"></span></div>
+      <div style="color:var(--mute);font-size:13px;margin-bottom:6px">Comment karne walon ke naam — ✓ matlab video mein aa chuka hai</div>
+      <ol id="team"></ol></section>
+    <section class="card"><h2>Activity log</h2><div class="log" id="log"></div></section>
+  </div>
+  <section class="card" id="setup" style="display:none">
+    <h2>Setup baaki hai</h2>
+    <div id="setupbody" style="color:var(--mute)"></div>
+  </section>
+  <p style="color:var(--mute);font-size:12px;text-align:center;margin:20px 0">Data har minute refresh hota hai · GitHub Actions se chalta hai</p>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D=null,filter='today',runsAt=0;
+const GATE=new Date('2027-01-01T00:00:00+05:30');
+const st=document.getElementById('stars');let s='';for(let i=0;i<40;i++){s+=`<circle cx="${(i*137)%600}" cy="${(i*53)%60+4}" r="${i%3?1:1.6}" fill="#fff" opacity=".8"/>`}st.innerHTML=s;
+function fmtLeft(ms){if(ms<=0)return '0m';const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4),x=Math.floor(ms%6e4/1e3);return d?`${d}d ${h}h ${m}m`:h?`${h}h ${m}m ${x}s`:`${m}m ${x}s`}
+function fmtTime(iso){const d=new Date(iso);return d.toLocaleString('en-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})}
+function ago(iso){const s=(Date.now()-new Date(iso))/1e3;if(s<60)return 'abhi';if(s<3600)return Math.floor(s/60)+' min pehle';if(s<86400)return Math.floor(s/3600)+' ghante pehle';return Math.floor(s/86400)+' din pehle'}
+const ST={scheduled:'Scheduled',rendering:'Video ban raha',ready:'Ready',posting:'Post ho raha',posted:'Posted ✓',failed:'Failed',missed:'Missed'};
+function tick(){
+  $('gatecd').textContent=fmtLeft(GATE-Date.now());
+  if(D&&D.next){$('nextcd').textContent=fmtLeft(new Date(D.next.post_at)-Date.now())}
+}
+setInterval(tick,1000);
+async function load(){
+  const tryUrls=['data/dashboard.json?t='+Date.now()];
+  for(const u of tryUrls){try{const r=await fetch(u,{cache:'no-store'});if(r.ok){D=await r.json();break}}catch(e){}}
+  if(!D){$('upd').textContent='data nahi mila';return}
+  render();
+  if(Date.now()-runsAt>110e3){runsAt=Date.now();loadRuns()}
+}
+function render(){
+  $('upd').textContent='updated '+ago(D.updated);
+  const a=D.account||{};
+  $('acct').textContent=a.connected?('@'+a.username):'Instagram not connected';
+  $('acct').style.color=a.connected?'var(--green)':'var(--red)';
+  const n=D.next;
+  $('nexttitle').textContent=n?n.title:'Season complete 🎉';
+  $('nexttime').textContent=n?fmtTime(n.post_at)+' IST · '+n.id:'';
+  $('nextst').textContent=n?ST[n.status]||n.status:'done';
+  $('nextst').className='pill st-'+(n?n.status:'posted');
+  $('keystxt').textContent=D.keys+'/'+D.keys_total;
+  $('keys').innerHTML=Array.from({length:D.keys_total},(_,i)=>`<span class="${i<D.keys?'on':''}"></span>`).join('');
+  const fh=D.followers_history||[];const f0=fh.length?fh[0][1]:null;
+  const stats=[[a.followers??'—','Followers'+(f0!=null&&a.followers!=null?` (+${a.followers-f0})`:'')],[D.team_total,'Team members'],[D.posted+'/'+D.total_episodes,'Episodes posted'],[Number(D.monsters_left).toLocaleString('en-IN'),'Monsters baaki']];
+  $('stats').innerHTML=stats.map(([v,l])=>`<div class="stat"><div class="v">${esc(v)}</div><div class="l">${esc(l)}</div></div>`).join('');
+  const base='https://github.com/'+D.repo+'/actions/workflows/';
+  $('runpost').href=base+'post.yml';$('runprev').href=base+'preview.yml';$('runsync').href=base+'sync.yml';
+  renderEps();
+  $('teamn').textContent=D.team_total+' log';
+  $('team').innerHTML=D.team.length?D.team.map((u,i)=>`<li><span class="r">${i+1}</span><span class="n">${esc(u.name)} ${u.featured?'<span style="color:var(--green)">✓</span>':''}</span><b style="color:var(--gold)">${esc(u.count)}</b></li>`).join(''):'<li style="grid-template-columns:1fr;color:var(--mute)">Abhi koi comment nahi aaya. Pehli video post hote hi naam yahan dikhenge.</li>';
+  $('log').innerHTML=(D.log||[]).map(l=>`<div class="${esc(l.level)}"><time>${esc(fmtTime(l.t))}</time>${esc(l.msg)}</div>`).join('')||'<div>—</div>';
+  const issues=[];
+  if(!a.connected)issues.push('Instagram token add karna hai: repo → Settings → Secrets → Actions → <b>IG_ACCESS_TOKEN</b>. Tab tak videos ban kar yahan download ke liye ready rahengi.'+(a.error?`<br><span style="color:var(--red)">${esc(a.error)}</span>`:''));
+  $('setup').style.display=issues.length?'block':'none';$('setupbody').innerHTML=issues.map(x=>`<p>${x}</p>`).join('');
+  tick();
+}
+function renderEps(){
+  const now=Date.now();const eps=D.episodes;
+  const sel=eps.filter(e=>{const t=new Date(e.post_at).getTime();
+    if(filter==='today')return t>now-12*36e5&&t<now+36*36e5;
+    if(filter==='up')return t>now;if(filter==='posted')return e.status==='posted';
+    if(filter==='problem')return e.status==='failed'||e.status==='missed';return true});
+  $('epcount').textContent=D.posted+' posted · '+eps.length+' total';
+  $('eps').innerHTML=sel.length?sel.map(e=>{
+    const th=e.thumb?`style="background-image:url('${esc(e.thumb)}')"`:'';
+    const acts=[e.permalink&&`<a href="${esc(e.permalink)}" target="_blank" rel="noopener">Instagram</a>`,e.video_url&&`<a href="${esc(e.video_url)}" target="_blank" rel="noopener">Video ⬇</a>`,e.preview_url&&`<a href="${esc(e.preview_url)}" target="_blank" rel="noopener">Preview</a>`].filter(Boolean).join('');
+    const stat=[e.likes!=null?`❤ ${e.likes}`:'',e.comments!=null?`💬 ${e.comments}`:''].filter(Boolean).join(' · ');
+    return `<div class="ep"><div class="th" ${th}>${e.thumb?'':esc(e.kind.toUpperCase())}</div><div>
+      <span class="st st-${esc(e.status)}">${esc(ST[e.status]||e.status)}</span>
+      <h3>${esc(e.title)}</h3><div class="meta">${esc(fmtTime(e.post_at))} · ${esc(e.id)}${stat?' · '+esc(stat):''}</div>
+      ${e.names&&e.names.length?`<div class="meta">Naam: ${esc(e.names.slice(0,6).join(' '))}${e.names.length>6?' …':''}</div>`:''}
+      ${e.error?`<div class="err">${esc(e.error)}</div>`:''}<div class="acts">${acts}</div></div></div>`}).join(''):'<div style="color:var(--mute)">Is filter mein kuch nahi.</div>';
+}
+document.getElementById('tabs').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;filter=b.dataset.f;for(const x of document.querySelectorAll('#tabs button'))x.setAttribute('aria-pressed',x===b);if(D)renderEps()});
+async function loadRuns(){
+  try{
+    const r=await fetch(`https://api.github.com/repos/${D.repo}/actions/runs?per_page=6`);if(!r.ok)throw 0;
+    const j=await r.json();const runs=j.workflow_runs||[];
+    const live=runs.some(x=>x.status!=='completed');$('ldot').className='dot'+(live?' live':'');
+    let html='';
+    for(const x of runs){
+      const cls=x.status!=='completed'?(x.status==='in_progress'?'s-run':'s-wait'):(x.conclusion==='success'?'s-ok':'s-bad');
+      const lab=x.status!=='completed'?(x.status==='in_progress'?'chal raha':'queue'):(x.conclusion==='success'?'done':x.conclusion);
+      let steps='';
+      if(x.status==='in_progress'){try{const jr=await fetch(x.jobs_url);const jj=await jr.json();const job=(jj.jobs||[])[0];
+        if(job)steps=`<div class="steps">${job.steps.map(s=>`<span class="${s.status==='in_progress'?'cur':s.conclusion==='success'?'done':''}">${esc(s.name)}</span>`).join('')}</div>`}catch(e){}}
+      html+=`<div class="run"><span class="st ${cls}">${esc(lab)}</span><div><a href="${esc(x.html_url)}" target="_blank" rel="noopener"><b>${esc(x.name)}</b></a><div style="color:var(--mute);font-size:12px">${esc(x.event)} · ${esc(ago(x.run_started_at||x.created_at))}</div></div><span></span>${steps}</div>`;
+    }
+    $('runs').innerHTML=html||'<div style="color:var(--mute)">Abhi tak koi run nahi.</div>';
+  }catch(e){$('runs').innerHTML='<div style="color:var(--mute)">GitHub status abhi load nahi hua (thodi der mein try hoga).</div>'}
+}
+load();setInterval(load,60e3);
+}
+</script>
+</body>
+</html>

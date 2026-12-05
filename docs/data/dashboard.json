@@ -1,0 +1,516 @@
+{
+ "updated": "2026-12-05T14:17:39+05:30",
+ "repo": "chirag639/chhotu-reel-automation",
+ "tag": "#ChhotuVsMonsters",
+ "slots": [
+  "12:30 PM",
+  "7:30 PM"
+ ],
+ "account": {},
+ "followers_history": [],
+ "next": {
+  "id": "D01-AM",
+  "kind": "am",
+  "day": 1,
+  "title": "Day 1: Aalas Monster aa gaya!",
+  "boss": "AALAS MONSTER",
+  "post_at": "2026-12-06T12:30:00+05:30",
+  "status": "scheduled"
+ },
+ "episodes": [
+  {
+   "id": "D01-AM",
+   "kind": "am",
+   "day": 1,
+   "title": "Day 1: Aalas Monster aa gaya!",
+   "boss": "AALAS MONSTER",
+   "post_at": "2026-12-06T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D01-PM",
+   "kind": "pm",
+   "day": 1,
+   "title": "Day 1: Team vs Aalas Monster",
+   "boss": "AALAS MONSTER",
+   "post_at": "2026-12-06T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D02-AM",
+   "kind": "am",
+   "day": 2,
+   "title": "Day 2: Mobile Monster aa gaya!",
+   "boss": "MOBILE MONSTER",
+   "post_at": "2026-12-07T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D02-PM",
+   "kind": "pm",
+   "day": 2,
+   "title": "Day 2: Team vs Mobile Monster",
+   "boss": "MOBILE MONSTER",
+   "post_at": "2026-12-07T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D03-AM",
+   "kind": "am",
+   "day": 3,
+   "title": "Day 3: Kal Se Monster aa gaya!",
+   "boss": "KAL SE MONSTER",
+   "post_at": "2026-12-08T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D03-PM",
+   "kind": "pm",
+   "day": 3,
+   "title": "Day 3: Team vs Kal Se Monster",
+   "boss": "KAL SE MONSTER",
+   "post_at": "2026-12-08T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D04-AM",
+   "kind": "am",
+   "day": 4,
+   "title": "Day 4: Neend Monster aa gaya!",
+   "boss": "NEEND MONSTER",
+   "post_at": "2026-12-09T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D04-PM",
+   "kind": "pm",
+   "day": 4,
+   "title": "Day 4: Team vs Neend Monster",
+   "boss": "NEEND MONSTER",
+   "post_at": "2026-12-09T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D05-AM",
+   "kind": "am",
+   "day": 5,
+   "title": "Day 5: Junk Food Monster aa gaya!",
+   "boss": "JUNK FOOD MONSTER",
+   "post_at": "2026-12-10T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D05-PM",
+   "kind": "pm",
+   "day": 5,
+   "title": "Day 5: Team vs Junk Food Monster",
+   "boss": "JUNK FOOD MONSTER",
+   "post_at": "2026-12-10T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D06-AM",
+   "kind": "am",
+   "day": 6,
+   "title": "Day 6: Bahana Monster aa gaya!",
+   "boss": "BAHANA MONSTER",
+   "post_at": "2026-12-11T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D06-PM",
+   "kind": "pm",
+   "day": 6,
+   "title": "Day 6: Team vs Bahana Monster",
+   "boss": "BAHANA MONSTER",
+   "post_at": "2026-12-11T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D07-AM",
+   "kind": "am",
+   "day": 7,
+   "title": "Day 7: Overthinking Monster aa gaya!",
+   "boss": "OVERTHINKING MONSTER",
+   "post_at": "2026-12-12T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D07-PM",
+   "kind": "pm",
+   "day": 7,
+   "title": "Day 7: Team vs Overthinking Monster",
+   "boss": "OVERTHINKING MONSTER",
+   "post_at": "2026-12-12T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D08-AM",
+   "kind": "am",
+   "day": 8,
+   "title": "Day 8: Darr Monster aa gaya!",
+   "boss": "DARR MONSTER",
+   "post_at": "2026-12-13T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D08-PM",
+   "kind": "pm",
+   "day": 8,
+   "title": "Day 8: Team vs Darr Monster",
+   "boss": "DARR MONSTER",
+   "post_at": "2026-12-13T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D09-AM",
+   "kind": "am",
+   "day": 9,
+   "title": "Day 9: Gussa Monster aa gaya!",
+   "boss": "GUSSA MONSTER",
+   "post_at": "2026-12-14T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D09-PM",
+   "kind": "pm",
+   "day": 9,
+   "title": "Day 9: Team vs Gussa Monster",
+   "boss": "GUSSA MONSTER",
+   "post_at": "2026-12-14T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D10-AM",
+   "kind": "am",
+   "day": 10,
+   "title": "Day 10: Log Kya Kahenge Monster aa gaya!",
+   "boss": "LOG KYA KAHENGE MONSTER",
+   "post_at": "2026-12-15T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D10-PM",
+   "kind": "pm",
+   "day": 10,
+   "title": "Day 10: Team vs Log Kya Kahenge Monster",
+   "boss": "LOG KYA KAHENGE MONSTER",
+   "post_at": "2026-12-15T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D11-AM",
+   "kind": "am",
+   "day": 11,
+   "title": "Day 11: Scroll Monster aa gaya!",
+   "boss": "SCROLL MONSTER",
+   "post_at": "2026-12-16T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D11-PM",
+   "kind": "pm",
+   "day": 11,
+   "title": "Day 11: Team vs Scroll Monster",
+   "boss": "SCROLL MONSTER",
+   "post_at": "2026-12-16T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D12-AM",
+   "kind": "am",
+   "day": 12,
+   "title": "Day 12: Late Night Monster aa gaya!",
+   "boss": "LATE NIGHT MONSTER",
+   "post_at": "2026-12-17T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D12-PM",
+   "kind": "pm",
+   "day": 12,
+   "title": "Day 12: Team vs Late Night Monster",
+   "boss": "LATE NIGHT MONSTER",
+   "post_at": "2026-12-17T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D13-AM",
+   "kind": "am",
+   "day": 13,
+   "title": "Day 13: Shortcut Monster aa gaya!",
+   "boss": "SHORTCUT MONSTER",
+   "post_at": "2026-12-18T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D13-PM",
+   "kind": "pm",
+   "day": 13,
+   "title": "Day 13: Team vs Shortcut Monster",
+   "boss": "SHORTCUT MONSTER",
+   "post_at": "2026-12-18T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D14-AM",
+   "kind": "am",
+   "day": 14,
+   "title": "Day 14: Negativity Monster aa gaya!",
+   "boss": "NEGATIVITY MONSTER",
+   "post_at": "2026-12-19T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D14-PM",
+   "kind": "pm",
+   "day": 14,
+   "title": "Day 14: Team vs Negativity Monster",
+   "boss": "NEGATIVITY MONSTER",
+   "post_at": "2026-12-19T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D15-AM",
+   "kind": "am",
+   "day": 15,
+   "title": "Day 15: Tension Monster aa gaya!",
+   "boss": "TENSION MONSTER",
+   "post_at": "2026-12-20T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D15-PM",
+   "kind": "pm",
+   "day": 15,
+   "title": "Day 15: Team vs Tension Monster",
+   "boss": "TENSION MONSTER",
+   "post_at": "2026-12-20T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D16-AM",
+   "kind": "am",
+   "day": 16,
+   "title": "Day 16: Fizoolkharchi Monster aa gaya!",
+   "boss": "FIZOOLKHARCHI MONSTER",
+   "post_at": "2026-12-21T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D16-PM",
+   "kind": "pm",
+   "day": 16,
+   "title": "Day 16: Team vs Fizoolkharchi Monster",
+   "boss": "FIZOOLKHARCHI MONSTER",
+   "post_at": "2026-12-21T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D17-AM",
+   "kind": "am",
+   "day": 17,
+   "title": "Day 17: Gossip Monster aa gaya!",
+   "boss": "GOSSIP MONSTER",
+   "post_at": "2026-12-22T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D17-PM",
+   "kind": "pm",
+   "day": 17,
+   "title": "Day 17: Team vs Gossip Monster",
+   "boss": "GOSSIP MONSTER",
+   "post_at": "2026-12-22T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D18-AM",
+   "kind": "am",
+   "day": 18,
+   "title": "Day 18: Ghamand Monster aa gaya!",
+   "boss": "GHAMAND MONSTER",
+   "post_at": "2026-12-23T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D18-PM",
+   "kind": "pm",
+   "day": 18,
+   "title": "Day 18: Team vs Ghamand Monster",
+   "boss": "GHAMAND MONSTER",
+   "post_at": "2026-12-23T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D19-AM",
+   "kind": "am",
+   "day": 19,
+   "title": "Day 19: Boriyat Monster aa gaya!",
+   "boss": "BORIYAT MONSTER",
+   "post_at": "2026-12-24T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D19-PM",
+   "kind": "pm",
+   "day": 19,
+   "title": "Day 19: Team vs Boriyat Monster",
+   "boss": "BORIYAT MONSTER",
+   "post_at": "2026-12-24T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D20-AM",
+   "kind": "am",
+   "day": 20,
+   "title": "Day 20: Distraction Monster aa gaya!",
+   "boss": "DISTRACTION MONSTER",
+   "post_at": "2026-12-25T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D20-PM",
+   "kind": "pm",
+   "day": 20,
+   "title": "Day 20: Team vs Distraction Monster",
+   "boss": "DISTRACTION MONSTER",
+   "post_at": "2026-12-25T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D21-AM",
+   "kind": "am",
+   "day": 21,
+   "title": "Day 21: Jalan Monster aa gaya!",
+   "boss": "JALAN MONSTER",
+   "post_at": "2026-12-26T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D21-PM",
+   "kind": "pm",
+   "day": 21,
+   "title": "Day 21: Team vs Jalan Monster",
+   "boss": "JALAN MONSTER",
+   "post_at": "2026-12-26T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D22-AM",
+   "kind": "am",
+   "day": 22,
+   "title": "Day 22: Bhulakkad Monster aa gaya!",
+   "boss": "BHULAKKAD MONSTER",
+   "post_at": "2026-12-27T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D22-PM",
+   "kind": "pm",
+   "day": 22,
+   "title": "Day 22: Team vs Bhulakkad Monster",
+   "boss": "BHULAKKAD MONSTER",
+   "post_at": "2026-12-27T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D23-AM",
+   "kind": "am",
+   "day": 23,
+   "title": "Day 23: Timepass Monster aa gaya!",
+   "boss": "TIMEPASS MONSTER",
+   "post_at": "2026-12-28T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D23-PM",
+   "kind": "pm",
+   "day": 23,
+   "title": "Day 23: Team vs Timepass Monster",
+   "boss": "TIMEPASS MONSTER",
+   "post_at": "2026-12-28T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D24-AM",
+   "kind": "am",
+   "day": 24,
+   "title": "Day 24: Give Up Monster aa gaya!",
+   "boss": "GIVE UP MONSTER",
+   "post_at": "2026-12-29T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D24-PM",
+   "kind": "pm",
+   "day": 24,
+   "title": "Day 24: Team vs Give Up Monster",
+   "boss": "GIVE UP MONSTER",
+   "post_at": "2026-12-29T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D25-AM",
+   "kind": "am",
+   "day": 25,
+   "title": "Day 25: Confusion Monster aa gaya!",
+   "boss": "CONFUSION MONSTER",
+   "post_at": "2026-12-30T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D25-PM",
+   "kind": "pm",
+   "day": 25,
+   "title": "Day 25: Team vs Confusion Monster",
+   "boss": "CONFUSION MONSTER",
+   "post_at": "2026-12-30T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D26-AM",
+   "kind": "am",
+   "day": 26,
+   "title": "Day 26: Maha Aalas King aa gaya!",
+   "boss": "MAHA AALAS KING",
+   "post_at": "2026-12-31T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "D26-PM",
+   "kind": "pm",
+   "day": 26,
+   "title": "Day 26: Team vs Maha Aalas King",
+   "boss": "MAHA AALAS KING",
+   "post_at": "2026-12-31T19:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "FINALE",
+   "kind": "finale",
+   "day": 27,
+   "title": "1 January: GATE OPEN!",
+   "boss": "",
+   "post_at": "2027-01-01T00:00:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "id": "THANKS",
+   "kind": "thanks",
+   "day": 27,
+   "title": "Team Chhotu Hall of Fame",
+   "boss": "",
+   "post_at": "2027-01-01T12:30:00+05:30",
+   "status": "scheduled"
+  }
+ ],
+ "team": [],
+ "team_total": 0,
+ "keys": 0,
+ "keys_total": 26,
+ "monsters_left": 10000,
+ "posted": 0,
+ "total_episodes": 54,
+ "log": []
+}
