@@ -1,0 +1,46 @@
+name: Preview episode
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: 'Episode id (D01-AM ... D26-PM, FINALE, THANKS)'
+        required: true
+        default: 'D01-AM'
+      demo_names:
+        description: 'Comments na ho to demo naam dikhao'
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: chhotu-state
+  cancel-in-progress: false
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - run: |
+          git config user.name "chhotu-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Render preview
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GH_TOKEN: ${{ github.token }}
+          IN_EPISODE: ${{ inputs.episode }}
+          IN_DEMO: ${{ inputs.demo_names }}
+        run: |
+          ARGS=(--episode "$IN_EPISODE")
+          if [ "$IN_DEMO" = "true" ]; then ARGS+=(--demo-names); fi
+          python -m automation.run preview "${ARGS[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preview-video
+          path: out/*.mp4
