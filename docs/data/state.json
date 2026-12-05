@@ -1,5 +1,7 @@
 {
- "account": {},
+ "account": {
+  "connected": false
+ },
  "followers_history": [],
  "episodes": {
   "D01-AM": {
@@ -21,6 +23,11 @@
    "t": "2026-12-05T14:56:23+05:30",
    "level": "info",
    "msg": "Preview D01-AM done (27.25s) https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/preview-D01-AM.mp4"
+  },
+  {
+   "t": "2026-12-06T00:17:46+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
  ],
  "blocklist": []
