@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:17:39+05:30",
+ "updated": "2026-12-05T14:56:23+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -15,7 +15,9 @@
   "title": "Day 1: Aalas Monster aa gaya!",
   "boss": "AALAS MONSTER",
   "post_at": "2026-12-06T12:30:00+05:30",
-  "status": "scheduled"
+  "status": "scheduled",
+  "preview_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/preview-D01-AM.mp4",
+  "thumb": "thumbs/D01-AM.jpg"
  },
  "episodes": [
   {
@@ -25,7 +27,9 @@
    "title": "Day 1: Aalas Monster aa gaya!",
    "boss": "AALAS MONSTER",
    "post_at": "2026-12-06T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "preview_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/preview-D01-AM.mp4",
+   "thumb": "thumbs/D01-AM.jpg"
   },
   {
    "id": "D01-PM",
@@ -512,5 +516,16 @@
  "monsters_left": 10000,
  "posted": 0,
  "total_episodes": 54,
- "log": []
+ "log": [
+  {
+   "t": "2026-12-05T14:56:23+05:30",
+   "level": "info",
+   "msg": "Preview D01-AM done (27.25s) https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/preview-D01-AM.mp4"
+  },
+  {
+   "t": "2026-12-05T14:55:30+05:30",
+   "level": "info",
+   "msg": "Preview render D01-AM"
+  }
+ ]
 }

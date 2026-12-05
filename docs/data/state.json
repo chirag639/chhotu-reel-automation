@@ -1,11 +1,27 @@
 {
  "account": {},
  "followers_history": [],
- "episodes": {},
+ "episodes": {
+  "D01-AM": {
+   "preview_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/preview-D01-AM.mp4",
+   "thumb": "thumbs/D01-AM.jpg"
+  }
+ },
  "users": {},
  "seen_comments": [],
  "series_media": [],
  "shield_history": [],
- "log": [],
+ "log": [
+  {
+   "t": "2026-12-05T14:55:30+05:30",
+   "level": "info",
+   "msg": "Preview render D01-AM"
+  },
+  {
+   "t": "2026-12-05T14:56:23+05:30",
+   "level": "info",
+   "msg": "Preview D01-AM done (27.25s) https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/preview-D01-AM.mp4"
+  }
+ ],
  "blocklist": []
 }
