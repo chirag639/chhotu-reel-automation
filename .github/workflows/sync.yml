@@ -1,0 +1,28 @@
+name: Sync comments
+on:
+  schedule:
+    - cron: '20 */2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: chhotu-state
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - run: |
+          git config user.name "chhotu-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Read Instagram comments + stats
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python -m automation.run sync
