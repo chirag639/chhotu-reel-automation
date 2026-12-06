@@ -11,9 +11,15 @@
   },
   "D01-PM": {
    "kind": "pm",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-06T21:26:20+05:30",
-   "error": null
+   "error": null,
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D01-PM.mp4",
+   "thumb": "thumbs/D01-PM.jpg",
+   "duration": 28.84,
+   "caption": "DAY 1 | AALAS MONSTER vs TEAM CHHOTU ⚔️\n\n\n🗝️ Chaabi 1/26 | 👾 9,620 monsters baaki\n💬 COMMENT mein apna username likho — agli video mein tumhara naam aayega!\n\n#ChhotuVsMonsters #1january #newyear2027 #animation #cartoon #hindi #reels #trending #motivation",
+   "names": [],
+   "top": null
   }
  },
  "users": {},
@@ -60,6 +66,11 @@
    "t": "2026-12-06T21:26:20+05:30",
    "level": "info",
    "msg": "Making episode D01-PM (Day 1: Team vs Aalas Monster)"
+  },
+  {
+   "t": "2026-12-06T21:27:44+05:30",
+   "level": "info",
+   "msg": "D01-PM video ready (28.84s)"
   }
  ],
  "blocklist": []
