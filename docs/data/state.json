@@ -8,6 +8,12 @@
    "preview_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/preview-D01-AM.mp4",
    "thumb": "thumbs/D01-AM.jpg",
    "status": "missed"
+  },
+  "D01-PM": {
+   "kind": "pm",
+   "status": "rendering",
+   "started": "2026-12-06T21:26:20+05:30",
+   "error": null
   }
  },
  "users": {},
@@ -49,6 +55,11 @@
    "t": "2026-12-06T15:56:42+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
+   "t": "2026-12-06T21:26:20+05:30",
+   "level": "info",
+   "msg": "Making episode D01-PM (Day 1: Team vs Aalas Monster)"
   }
  ],
  "blocklist": []

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:56:42+05:30",
+ "updated": "2026-12-06T21:26:20+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,12 +11,12 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D01-PM",
-  "kind": "pm",
-  "day": 1,
-  "title": "Day 1: Team vs Aalas Monster",
-  "boss": "AALAS MONSTER",
-  "post_at": "2026-12-06T19:30:00+05:30",
+  "id": "D02-AM",
+  "kind": "am",
+  "day": 2,
+  "title": "Day 2: Mobile Monster aa gaya!",
+  "boss": "MOBILE MONSTER",
+  "post_at": "2026-12-07T12:30:00+05:30",
   "status": "scheduled"
  },
  "episodes": [
@@ -38,7 +38,7 @@
    "title": "Day 1: Team vs Aalas Monster",
    "boss": "AALAS MONSTER",
    "post_at": "2026-12-06T19:30:00+05:30",
-   "status": "scheduled"
+   "status": "rendering"
   },
   {
    "id": "D02-AM",
@@ -517,6 +517,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-06T21:26:20+05:30",
+   "level": "info",
+   "msg": "Making episode D01-PM (Day 1: Team vs Aalas Monster)"
+  },
   {
    "t": "2026-12-06T15:56:42+05:30",
    "level": "warn",
