@@ -11,8 +11,8 @@
   },
   "D01-PM": {
    "kind": "pm",
-   "status": "ready",
-   "started": "2026-12-06T21:26:20+05:30",
+   "status": "rendering",
+   "started": "2026-12-06T21:58:17+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D01-PM.mp4",
    "thumb": "thumbs/D01-PM.jpg",
@@ -76,6 +76,11 @@
    "t": "2026-12-06T21:27:46+05:30",
    "level": "warn",
    "msg": "D01-PM: Instagram not connected - video saved for manual posting"
+  },
+  {
+   "t": "2026-12-06T21:58:17+05:30",
+   "level": "info",
+   "msg": "Making episode D01-PM (Day 1: Team vs Aalas Monster)"
   }
  ],
  "blocklist": []
