@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:12:59+05:30",
+ "updated": "2026-12-06T15:56:42+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,15 +11,13 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D01-AM",
-  "kind": "am",
+  "id": "D01-PM",
+  "kind": "pm",
   "day": 1,
-  "title": "Day 1: Aalas Monster aa gaya!",
+  "title": "Day 1: Team vs Aalas Monster",
   "boss": "AALAS MONSTER",
-  "post_at": "2026-12-06T12:30:00+05:30",
-  "status": "scheduled",
-  "preview_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/preview-D01-AM.mp4",
-  "thumb": "thumbs/D01-AM.jpg"
+  "post_at": "2026-12-06T19:30:00+05:30",
+  "status": "scheduled"
  },
  "episodes": [
   {
@@ -29,7 +27,7 @@
    "title": "Day 1: Aalas Monster aa gaya!",
    "boss": "AALAS MONSTER",
    "post_at": "2026-12-06T12:30:00+05:30",
-   "status": "scheduled",
+   "status": "missed",
    "preview_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/preview-D01-AM.mp4",
    "thumb": "thumbs/D01-AM.jpg"
   },
@@ -519,6 +517,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-06T15:56:42+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
   {
    "t": "2026-12-06T07:12:59+05:30",
    "level": "warn",
