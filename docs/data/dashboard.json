@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:02:40+05:30",
+ "updated": "2026-12-07T20:57:51+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,12 +11,12 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D02-AM",
+  "id": "D03-AM",
   "kind": "am",
-  "day": 2,
-  "title": "Day 2: Mobile Monster aa gaya!",
-  "boss": "MOBILE MONSTER",
-  "post_at": "2026-12-07T12:30:00+05:30",
+  "day": 3,
+  "title": "Day 3: Kal Se Monster aa gaya!",
+  "boss": "KAL SE MONSTER",
+  "post_at": "2026-12-08T12:30:00+05:30",
   "status": "scheduled"
  },
  "episodes": [
@@ -51,7 +51,7 @@
    "title": "Day 2: Mobile Monster aa gaya!",
    "boss": "MOBILE MONSTER",
    "post_at": "2026-12-07T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "missed"
   },
   {
    "id": "D02-PM",
@@ -60,7 +60,7 @@
    "title": "Day 2: Team vs Mobile Monster",
    "boss": "MOBILE MONSTER",
    "post_at": "2026-12-07T19:30:00+05:30",
-   "status": "scheduled"
+   "status": "missed"
   },
   {
    "id": "D03-AM",
@@ -521,6 +521,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-07T20:57:51+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
   {
    "t": "2026-12-07T09:02:40+05:30",
    "level": "warn",
