@@ -38,6 +38,9 @@
   },
   "D04-PM": {
    "status": "missed"
+  },
+  "D05-AM": {
+   "status": "missed"
   }
  },
  "users": {},
@@ -214,6 +217,11 @@
    "t": "2026-12-10T10:33:28+05:30",
    "level": "info",
    "msg": "No episode due right now."
+  },
+  {
+   "t": "2026-12-10T15:57:35+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
  ],
  "blocklist": []
