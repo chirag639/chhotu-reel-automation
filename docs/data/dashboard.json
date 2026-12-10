@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:57:35+05:30",
+ "updated": "2026-12-11T04:57:56+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,12 +11,12 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D05-PM",
-  "kind": "pm",
-  "day": 5,
-  "title": "Day 5: Team vs Junk Food Monster",
-  "boss": "JUNK FOOD MONSTER",
-  "post_at": "2026-12-10T19:30:00+05:30",
+  "id": "D06-AM",
+  "kind": "am",
+  "day": 6,
+  "title": "Day 6: Bahana Monster aa gaya!",
+  "boss": "BAHANA MONSTER",
+  "post_at": "2026-12-11T12:30:00+05:30",
   "status": "scheduled"
  },
  "episodes": [
@@ -114,7 +114,7 @@
    "title": "Day 5: Team vs Junk Food Monster",
    "boss": "JUNK FOOD MONSTER",
    "post_at": "2026-12-10T19:30:00+05:30",
-   "status": "scheduled"
+   "status": "missed"
   },
   {
    "id": "D06-AM",
@@ -521,6 +521,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-11T04:57:56+05:30",
+   "level": "info",
+   "msg": "No episode due right now."
+  },
   {
    "t": "2026-12-10T15:57:35+05:30",
    "level": "warn",
