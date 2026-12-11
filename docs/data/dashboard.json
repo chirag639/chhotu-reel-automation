@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:39:06+05:30",
+ "updated": "2026-12-11T12:39:45+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -17,7 +17,7 @@
   "title": "Day 6: Bahana Monster aa gaya!",
   "boss": "BAHANA MONSTER",
   "post_at": "2026-12-11T12:30:00+05:30",
-  "status": "rendering",
+  "status": "ready",
   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D06-AM.mp4",
   "thumb": "thumbs/D06-AM.jpg",
   "duration": 27.75,
@@ -127,7 +127,7 @@
    "title": "Day 6: Bahana Monster aa gaya!",
    "boss": "BAHANA MONSTER",
    "post_at": "2026-12-11T12:30:00+05:30",
-   "status": "rendering",
+   "status": "ready",
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D06-AM.mp4",
    "thumb": "thumbs/D06-AM.jpg",
    "duration": 27.75,
@@ -529,6 +529,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-11T12:39:45+05:30",
+   "level": "info",
+   "msg": "D06-AM video ready (27.75s)"
+  },
   {
    "t": "2026-12-11T12:39:06+05:30",
    "level": "info",

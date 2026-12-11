@@ -47,7 +47,7 @@
   },
   "D06-AM": {
    "kind": "am",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-11T12:39:06+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D06-AM.mp4",
@@ -272,6 +272,11 @@
    "t": "2026-12-11T12:39:06+05:30",
    "level": "info",
    "msg": "Making episode D06-AM (Day 6: Bahana Monster aa gaya!)"
+  },
+  {
+   "t": "2026-12-11T12:39:45+05:30",
+   "level": "info",
+   "msg": "D06-AM video ready (27.75s)"
   }
  ],
  "blocklist": []
