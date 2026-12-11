@@ -47,9 +47,15 @@
   },
   "D06-AM": {
    "kind": "am",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-11T12:19:52+05:30",
-   "error": null
+   "error": null,
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D06-AM.mp4",
+   "thumb": "thumbs/D06-AM.jpg",
+   "duration": 27.75,
+   "caption": "DAY 6 | BAHANA MONSTER aa gaya! 😱\n\nChhotu akela nahi lad sakta... ❤️ LIKE karo to power milegi, 🔁 SHARE karo to nayi power!\n💬 COMMENT mein apna username likho — aaj shaam 7:30 ki video mein TUMHARA NAAM Chhotu ki team mein aayega! 🛡️\n\n🔒 Gate khulne mein 21 din baaki | 🗝️ Chaabi 5/26\n\n#ChhotuVsMonsters #1january #newyear2027 #newyearresolution #animation #cartoon #hindi #reels #trending #motivation",
+   "names": [],
+   "top": null
   }
  },
  "users": {},
@@ -251,6 +257,11 @@
    "t": "2026-12-11T12:19:52+05:30",
    "level": "info",
    "msg": "Making episode D06-AM (Day 6: Bahana Monster aa gaya!)"
+  },
+  {
+   "t": "2026-12-11T12:20:50+05:30",
+   "level": "info",
+   "msg": "D06-AM video ready (27.75s)"
   }
  ],
  "blocklist": []
