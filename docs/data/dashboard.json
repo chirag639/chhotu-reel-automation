@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:39:48+05:30",
+ "updated": "2026-12-12T05:05:44+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,17 +11,13 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D06-AM",
+  "id": "D07-AM",
   "kind": "am",
-  "day": 6,
-  "title": "Day 6: Bahana Monster aa gaya!",
-  "boss": "BAHANA MONSTER",
-  "post_at": "2026-12-11T12:30:00+05:30",
-  "status": "ready",
-  "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D06-AM.mp4",
-  "thumb": "thumbs/D06-AM.jpg",
-  "duration": 27.75,
-  "names": []
+  "day": 7,
+  "title": "Day 7: Overthinking Monster aa gaya!",
+  "boss": "OVERTHINKING MONSTER",
+  "post_at": "2026-12-12T12:30:00+05:30",
+  "status": "scheduled"
  },
  "episodes": [
   {
@@ -140,7 +136,7 @@
    "title": "Day 6: Team vs Bahana Monster",
    "boss": "BAHANA MONSTER",
    "post_at": "2026-12-11T19:30:00+05:30",
-   "status": "scheduled"
+   "status": "missed"
   },
   {
    "id": "D07-AM",
@@ -529,6 +525,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-12T05:05:44+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
   {
    "t": "2026-12-11T12:39:47+05:30",
    "level": "warn",
