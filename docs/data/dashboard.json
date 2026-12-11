@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:25:18+05:30",
+ "updated": "2026-12-11T12:19:52+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -17,7 +17,7 @@
   "title": "Day 6: Bahana Monster aa gaya!",
   "boss": "BAHANA MONSTER",
   "post_at": "2026-12-11T12:30:00+05:30",
-  "status": "scheduled"
+  "status": "rendering"
  },
  "episodes": [
   {
@@ -123,7 +123,7 @@
    "title": "Day 6: Bahana Monster aa gaya!",
    "boss": "BAHANA MONSTER",
    "post_at": "2026-12-11T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "rendering"
   },
   {
    "id": "D06-PM",
@@ -521,6 +521,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-11T12:19:52+05:30",
+   "level": "info",
+   "msg": "Making episode D06-AM (Day 6: Bahana Monster aa gaya!)"
+  },
   {
    "t": "2026-12-11T11:25:18+05:30",
    "level": "warn",

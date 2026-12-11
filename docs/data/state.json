@@ -44,6 +44,12 @@
   },
   "D05-PM": {
    "status": "missed"
+  },
+  "D06-AM": {
+   "kind": "am",
+   "status": "rendering",
+   "started": "2026-12-11T12:19:52+05:30",
+   "error": null
   }
  },
  "users": {},
@@ -240,6 +246,11 @@
    "t": "2026-12-11T11:25:18+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
+   "t": "2026-12-11T12:19:52+05:30",
+   "level": "info",
+   "msg": "Making episode D06-AM (Day 6: Bahana Monster aa gaya!)"
   }
  ],
  "blocklist": []
