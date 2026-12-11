@@ -47,8 +47,8 @@
   },
   "D06-AM": {
    "kind": "am",
-   "status": "ready",
-   "started": "2026-12-11T12:19:52+05:30",
+   "status": "rendering",
+   "started": "2026-12-11T12:39:06+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D06-AM.mp4",
    "thumb": "thumbs/D06-AM.jpg",
@@ -267,6 +267,11 @@
    "t": "2026-12-11T12:20:52+05:30",
    "level": "warn",
    "msg": "D06-AM: Instagram not connected - video saved for manual posting"
+  },
+  {
+   "t": "2026-12-11T12:39:06+05:30",
+   "level": "info",
+   "msg": "Making episode D06-AM (Day 6: Bahana Monster aa gaya!)"
   }
  ],
  "blocklist": []
