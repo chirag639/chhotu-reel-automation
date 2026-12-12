@@ -62,7 +62,7 @@
   },
   "D07-AM": {
    "kind": "am",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-12T12:35:24+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D07-AM.mp4",
@@ -332,6 +332,11 @@
    "t": "2026-12-12T12:35:24+05:30",
    "level": "info",
    "msg": "Making episode D07-AM (Day 7: Overthinking Monster aa gaya!)"
+  },
+  {
+   "t": "2026-12-12T12:36:18+05:30",
+   "level": "info",
+   "msg": "D07-AM video ready (28.33s)"
   }
  ],
  "blocklist": []
