@@ -62,8 +62,8 @@
   },
   "D07-AM": {
    "kind": "am",
-   "status": "ready",
-   "started": "2026-12-12T12:17:05+05:30",
+   "status": "rendering",
+   "started": "2026-12-12T12:35:24+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D07-AM.mp4",
    "thumb": "thumbs/D07-AM.jpg",
@@ -327,6 +327,11 @@
    "t": "2026-12-12T12:17:58+05:30",
    "level": "warn",
    "msg": "D07-AM: Instagram not connected - video saved for manual posting"
+  },
+  {
+   "t": "2026-12-12T12:35:24+05:30",
+   "level": "info",
+   "msg": "Making episode D07-AM (Day 7: Overthinking Monster aa gaya!)"
   }
  ],
  "blocklist": []
