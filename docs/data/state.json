@@ -59,6 +59,12 @@
   },
   "D06-PM": {
    "status": "missed"
+  },
+  "D07-AM": {
+   "kind": "am",
+   "status": "rendering",
+   "started": "2026-12-12T12:17:05+05:30",
+   "error": null
   }
  },
  "users": {},
@@ -300,6 +306,11 @@
    "t": "2026-12-12T06:08:46+05:30",
    "level": "info",
    "msg": "No episode due right now."
+  },
+  {
+   "t": "2026-12-12T12:17:05+05:30",
+   "level": "info",
+   "msg": "Making episode D07-AM (Day 7: Overthinking Monster aa gaya!)"
   }
  ],
  "blocklist": []
