@@ -342,6 +342,11 @@
    "t": "2026-12-12T12:36:20+05:30",
    "level": "warn",
    "msg": "D07-AM: Instagram not connected - video saved for manual posting"
+  },
+  {
+   "t": "2026-12-12T20:21:37+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
  ],
  "blocklist": []

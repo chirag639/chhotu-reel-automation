@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:36:21+05:30",
+ "updated": "2026-12-12T20:21:37+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,17 +11,13 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D07-AM",
+  "id": "D08-AM",
   "kind": "am",
-  "day": 7,
-  "title": "Day 7: Overthinking Monster aa gaya!",
-  "boss": "OVERTHINKING MONSTER",
-  "post_at": "2026-12-12T12:30:00+05:30",
-  "status": "ready",
-  "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D07-AM.mp4",
-  "thumb": "thumbs/D07-AM.jpg",
-  "duration": 28.33,
-  "names": []
+  "day": 8,
+  "title": "Day 8: Darr Monster aa gaya!",
+  "boss": "DARR MONSTER",
+  "post_at": "2026-12-13T12:30:00+05:30",
+  "status": "scheduled"
  },
  "episodes": [
   {
@@ -162,7 +158,7 @@
    "title": "Day 7: Team vs Overthinking Monster",
    "boss": "OVERTHINKING MONSTER",
    "post_at": "2026-12-12T19:30:00+05:30",
-   "status": "scheduled"
+   "status": "missed"
   },
   {
    "id": "D08-AM",
@@ -533,6 +529,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-12T20:21:37+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
   {
    "t": "2026-12-12T12:36:20+05:30",
    "level": "warn",
