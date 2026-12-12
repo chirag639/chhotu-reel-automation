@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:17:05+05:30",
+ "updated": "2026-12-12T12:17:57+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -17,7 +17,11 @@
   "title": "Day 7: Overthinking Monster aa gaya!",
   "boss": "OVERTHINKING MONSTER",
   "post_at": "2026-12-12T12:30:00+05:30",
-  "status": "rendering"
+  "status": "ready",
+  "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D07-AM.mp4",
+  "thumb": "thumbs/D07-AM.jpg",
+  "duration": 28.33,
+  "names": []
  },
  "episodes": [
   {
@@ -145,7 +149,11 @@
    "title": "Day 7: Overthinking Monster aa gaya!",
    "boss": "OVERTHINKING MONSTER",
    "post_at": "2026-12-12T12:30:00+05:30",
-   "status": "rendering"
+   "status": "ready",
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D07-AM.mp4",
+   "thumb": "thumbs/D07-AM.jpg",
+   "duration": 28.33,
+   "names": []
   },
   {
    "id": "D07-PM",
@@ -525,6 +533,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-12T12:17:57+05:30",
+   "level": "info",
+   "msg": "D07-AM video ready (28.33s)"
+  },
   {
    "t": "2026-12-12T12:17:05+05:30",
    "level": "info",

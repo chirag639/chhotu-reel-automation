@@ -62,9 +62,15 @@
   },
   "D07-AM": {
    "kind": "am",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-12T12:17:05+05:30",
-   "error": null
+   "error": null,
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D07-AM.mp4",
+   "thumb": "thumbs/D07-AM.jpg",
+   "duration": 28.33,
+   "caption": "DAY 7 | OVERTHINKING MONSTER aa gaya! 😱\n\nChhotu akela nahi lad sakta... ❤️ LIKE karo to power milegi, 🔁 SHARE karo to nayi power!\n💬 COMMENT mein apna username likho — aaj shaam 7:30 ki video mein TUMHARA NAAM Chhotu ki team mein aayega! 🛡️\n\n🔒 Gate khulne mein 20 din baaki | 🗝️ Chaabi 6/26\n\n#ChhotuVsMonsters #1january #newyear2027 #newyearresolution #animation #cartoon #hindi #reels #trending #motivation",
+   "names": [],
+   "top": null
   }
  },
  "users": {},
@@ -311,6 +317,11 @@
    "t": "2026-12-12T12:17:05+05:30",
    "level": "info",
    "msg": "Making episode D07-AM (Day 7: Overthinking Monster aa gaya!)"
+  },
+  {
+   "t": "2026-12-12T12:17:57+05:30",
+   "level": "info",
+   "msg": "D07-AM video ready (28.33s)"
   }
  ],
  "blocklist": []
