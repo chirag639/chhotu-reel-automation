@@ -391,6 +391,11 @@
    "t": "2026-12-14T04:27:17+05:30",
    "level": "info",
    "msg": "No episode due right now."
+  },
+  {
+   "t": "2026-12-14T05:19:55+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
  ],
  "blocklist": []
