@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:20:40+05:30",
+ "updated": "2026-12-15T16:30:09+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,12 +11,12 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D10-AM",
-  "kind": "am",
+  "id": "D10-PM",
+  "kind": "pm",
   "day": 10,
-  "title": "Day 10: Log Kya Kahenge Monster aa gaya!",
+  "title": "Day 10: Team vs Log Kya Kahenge Monster",
   "boss": "LOG KYA KAHENGE MONSTER",
-  "post_at": "2026-12-15T12:30:00+05:30",
+  "post_at": "2026-12-15T19:30:00+05:30",
   "status": "scheduled"
  },
  "episodes": [
@@ -203,7 +203,7 @@
    "title": "Day 10: Log Kya Kahenge Monster aa gaya!",
    "boss": "LOG KYA KAHENGE MONSTER",
    "post_at": "2026-12-15T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "missed"
   },
   {
    "id": "D10-PM",
@@ -530,6 +530,11 @@
  "total_episodes": 54,
  "log": [
   {
+   "t": "2026-12-15T16:30:09+05:30",
+   "level": "info",
+   "msg": "No episode due right now."
+  },
+  {
    "t": "2026-12-15T09:20:39+05:30",
    "level": "info",
    "msg": "No episode due right now."
@@ -823,11 +828,6 @@
    "t": "2026-12-06T21:27:44+05:30",
    "level": "info",
    "msg": "D01-PM video ready (28.84s)"
-  },
-  {
-   "t": "2026-12-06T21:26:20+05:30",
-   "level": "info",
-   "msg": "Making episode D01-PM (Day 1: Team vs Aalas Monster)"
   }
  ]
 }
