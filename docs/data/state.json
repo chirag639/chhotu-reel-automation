@@ -92,6 +92,12 @@
   },
   "D10-PM": {
    "status": "missed"
+  },
+  "D11-AM": {
+   "kind": "am",
+   "status": "rendering",
+   "started": "2026-12-16T12:18:19+05:30",
+   "error": null
   }
  },
  "users": {},
@@ -463,6 +469,11 @@
    "t": "2026-12-16T11:28:10+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
+   "t": "2026-12-16T12:18:19+05:30",
+   "level": "info",
+   "msg": "Making episode D11-AM (Day 11: Scroll Monster aa gaya!)"
   }
  ],
  "blocklist": []
