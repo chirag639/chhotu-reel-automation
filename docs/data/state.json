@@ -95,7 +95,7 @@
   },
   "D11-AM": {
    "kind": "am",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-16T12:29:17+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D11-AM.mp4",
@@ -495,6 +495,11 @@
    "t": "2026-12-16T12:29:17+05:30",
    "level": "info",
    "msg": "Making episode D11-AM (Day 11: Scroll Monster aa gaya!)"
+  },
+  {
+   "t": "2026-12-16T12:29:50+05:30",
+   "level": "info",
+   "msg": "D11-AM video ready (27.09s)"
   }
  ],
  "blocklist": []

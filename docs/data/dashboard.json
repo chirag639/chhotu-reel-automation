@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:29:17+05:30",
+ "updated": "2026-12-16T12:29:50+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -17,7 +17,7 @@
   "title": "Day 11: Scroll Monster aa gaya!",
   "boss": "SCROLL MONSTER",
   "post_at": "2026-12-16T12:30:00+05:30",
-  "status": "rendering",
+  "status": "ready",
   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D11-AM.mp4",
   "thumb": "thumbs/D11-AM.jpg",
   "duration": 27.09,
@@ -225,7 +225,7 @@
    "title": "Day 11: Scroll Monster aa gaya!",
    "boss": "SCROLL MONSTER",
    "post_at": "2026-12-16T12:30:00+05:30",
-   "status": "rendering",
+   "status": "ready",
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D11-AM.mp4",
    "thumb": "thumbs/D11-AM.jpg",
    "duration": 27.09,
@@ -538,6 +538,11 @@
  "total_episodes": 54,
  "log": [
   {
+   "t": "2026-12-16T12:29:50+05:30",
+   "level": "info",
+   "msg": "D11-AM video ready (27.09s)"
+  },
+  {
    "t": "2026-12-16T12:29:17+05:30",
    "level": "info",
    "msg": "Making episode D11-AM (Day 11: Scroll Monster aa gaya!)"
@@ -831,11 +836,6 @@
    "t": "2026-12-08T01:41:37+05:30",
    "level": "info",
    "msg": "No episode due right now."
-  },
-  {
-   "t": "2026-12-07T20:57:51+05:30",
-   "level": "warn",
-   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
  ]
 }
