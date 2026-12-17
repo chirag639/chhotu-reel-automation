@@ -107,6 +107,9 @@
   },
   "D11-PM": {
    "status": "missed"
+  },
+  "D12-AM": {
+   "status": "missed"
   }
  },
  "users": {},
@@ -541,6 +544,11 @@
   },
   {
    "t": "2026-12-17T11:25:43+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
+   "t": "2026-12-17T18:40:28+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
