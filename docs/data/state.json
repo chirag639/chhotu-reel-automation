@@ -113,7 +113,7 @@
   },
   "D12-PM": {
    "kind": "pm",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-17T19:59:24+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D12-PM.mp4",
@@ -583,6 +583,11 @@
    "t": "2026-12-17T19:59:24+05:30",
    "level": "info",
    "msg": "Making episode D12-PM (Day 12: Team vs Late Night Monster)"
+  },
+  {
+   "t": "2026-12-17T20:00:01+05:30",
+   "level": "info",
+   "msg": "D12-PM video ready (30.07s)"
   }
  ],
  "blocklist": []
