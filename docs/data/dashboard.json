@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:12:15+05:30",
+ "updated": "2026-12-17T19:12:55+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -17,7 +17,11 @@
   "title": "Day 12: Team vs Late Night Monster",
   "boss": "LATE NIGHT MONSTER",
   "post_at": "2026-12-17T19:30:00+05:30",
-  "status": "rendering"
+  "status": "ready",
+  "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D12-PM.mp4",
+  "thumb": "thumbs/D12-PM.jpg",
+  "duration": 30.07,
+  "names": []
  },
  "episodes": [
   {
@@ -252,7 +256,11 @@
    "title": "Day 12: Team vs Late Night Monster",
    "boss": "LATE NIGHT MONSTER",
    "post_at": "2026-12-17T19:30:00+05:30",
-   "status": "rendering"
+   "status": "ready",
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D12-PM.mp4",
+   "thumb": "thumbs/D12-PM.jpg",
+   "duration": 30.07,
+   "names": []
   },
   {
    "id": "D13-AM",
@@ -533,6 +541,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-17T19:12:55+05:30",
+   "level": "info",
+   "msg": "D12-PM video ready (30.07s)"
+  },
   {
    "t": "2026-12-17T19:12:15+05:30",
    "level": "info",
@@ -825,11 +838,6 @@
   },
   {
    "t": "2026-12-10T02:37:19+05:30",
-   "level": "warn",
-   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
-  },
-  {
-   "t": "2026-12-09T10:19:53+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
