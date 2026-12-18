@@ -125,6 +125,12 @@
   },
   "D13-AM": {
    "status": "missed"
+  },
+  "D13-PM": {
+   "kind": "pm",
+   "status": "rendering",
+   "started": "2026-12-18T18:46:49+05:30",
+   "error": null
   }
  },
  "users": {},
@@ -626,6 +632,11 @@
    "t": "2026-12-18T18:21:20+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
+   "t": "2026-12-18T18:46:49+05:30",
+   "level": "info",
+   "msg": "Making episode D13-PM (Day 13: Team vs Shortcut Monster)"
   }
  ],
  "blocklist": []
