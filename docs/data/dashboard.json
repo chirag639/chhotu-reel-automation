@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:47:39+05:30",
+ "updated": "2026-12-18T19:33:47+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -17,7 +17,7 @@
   "title": "Day 13: Team vs Shortcut Monster",
   "boss": "SHORTCUT MONSTER",
   "post_at": "2026-12-18T19:30:00+05:30",
-  "status": "ready",
+  "status": "rendering",
   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D13-PM.mp4",
   "thumb": "thumbs/D13-PM.jpg",
   "duration": 28.74,
@@ -278,7 +278,7 @@
    "title": "Day 13: Team vs Shortcut Monster",
    "boss": "SHORTCUT MONSTER",
    "post_at": "2026-12-18T19:30:00+05:30",
-   "status": "ready",
+   "status": "rendering",
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D13-PM.mp4",
    "thumb": "thumbs/D13-PM.jpg",
    "duration": 28.74,
@@ -545,6 +545,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-18T19:33:47+05:30",
+   "level": "info",
+   "msg": "Making episode D13-PM (Day 13: Team vs Shortcut Monster)"
+  },
   {
    "t": "2026-12-18T18:47:37+05:30",
    "level": "warn",
@@ -839,11 +844,6 @@
    "t": "2026-12-11T12:39:47+05:30",
    "level": "warn",
    "msg": "D06-AM: Instagram not connected - video saved for manual posting"
-  },
-  {
-   "t": "2026-12-11T12:39:45+05:30",
-   "level": "info",
-   "msg": "D06-AM video ready (27.75s)"
   }
  ]
 }
