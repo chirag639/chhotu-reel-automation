@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:12:35+05:30",
+ "updated": "2026-12-19T18:54:11+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -17,7 +17,7 @@
   "title": "Day 14: Team vs Negativity Monster",
   "boss": "NEGATIVITY MONSTER",
   "post_at": "2026-12-19T19:30:00+05:30",
-  "status": "scheduled"
+  "status": "rendering"
  },
  "episodes": [
   {
@@ -296,7 +296,7 @@
    "title": "Day 14: Team vs Negativity Monster",
    "boss": "NEGATIVITY MONSTER",
    "post_at": "2026-12-19T19:30:00+05:30",
-   "status": "scheduled"
+   "status": "rendering"
   },
   {
    "id": "D15-AM",
@@ -541,6 +541,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-19T18:54:11+05:30",
+   "level": "info",
+   "msg": "Making episode D14-PM (Day 14: Team vs Negativity Monster)"
+  },
   {
    "t": "2026-12-19T18:12:33+05:30",
    "level": "info",
@@ -835,11 +840,6 @@
    "t": "2026-12-12T20:21:37+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
-  },
-  {
-   "t": "2026-12-12T12:36:20+05:30",
-   "level": "warn",
-   "msg": "D07-AM: Instagram not connected - video saved for manual posting"
   }
  ]
 }

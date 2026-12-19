@@ -140,6 +140,12 @@
   },
   "D14-AM": {
    "status": "missed"
+  },
+  "D14-PM": {
+   "kind": "pm",
+   "status": "rendering",
+   "started": "2026-12-19T18:54:11+05:30",
+   "error": null
   }
  },
  "users": {},
@@ -706,6 +712,11 @@
    "t": "2026-12-19T18:12:33+05:30",
    "level": "info",
    "msg": "No episode due right now."
+  },
+  {
+   "t": "2026-12-19T18:54:11+05:30",
+   "level": "info",
+   "msg": "Making episode D14-PM (Day 14: Team vs Negativity Monster)"
   }
  ],
  "blocklist": []
