@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:55:03+05:30",
+ "updated": "2026-12-19T22:38:35+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,17 +11,13 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D14-PM",
-  "kind": "pm",
-  "day": 14,
-  "title": "Day 14: Team vs Negativity Monster",
-  "boss": "NEGATIVITY MONSTER",
-  "post_at": "2026-12-19T19:30:00+05:30",
-  "status": "ready",
-  "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D14-PM.mp4",
-  "thumb": "thumbs/D14-PM.jpg",
-  "duration": 29.23,
-  "names": []
+  "id": "D15-AM",
+  "kind": "am",
+  "day": 15,
+  "title": "Day 15: Tension Monster aa gaya!",
+  "boss": "TENSION MONSTER",
+  "post_at": "2026-12-20T12:30:00+05:30",
+  "status": "scheduled"
  },
  "episodes": [
   {
@@ -550,6 +546,11 @@
  "total_episodes": 54,
  "log": [
   {
+   "t": "2026-12-19T22:38:35+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
    "t": "2026-12-19T18:55:02+05:30",
    "level": "warn",
    "msg": "D14-PM: Instagram not connected - video saved for manual posting"
@@ -841,11 +842,6 @@
   },
   {
    "t": "2026-12-13T10:54:04+05:30",
-   "level": "info",
-   "msg": "No episode due right now."
-  },
-  {
-   "t": "2026-12-13T04:43:56+05:30",
    "level": "info",
    "msg": "No episode due right now."
   }
