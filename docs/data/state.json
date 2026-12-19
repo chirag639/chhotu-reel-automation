@@ -143,9 +143,15 @@
   },
   "D14-PM": {
    "kind": "pm",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-19T18:54:11+05:30",
-   "error": null
+   "error": null,
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D14-PM.mp4",
+   "thumb": "thumbs/D14-PM.jpg",
+   "duration": 29.23,
+   "caption": "DAY 14 | NEGATIVITY MONSTER vs TEAM CHHOTU ⚔️\n\n\n🗝️ Chaabi 14/26 | 👾 4,620 monsters baaki\n💬 COMMENT mein apna username likho — agli video mein tumhara naam aayega!\n\n#ChhotuVsMonsters #1january #newyear2027 #animation #cartoon #hindi #reels #trending #motivation",
+   "names": [],
+   "top": null
   }
  },
  "users": {},
@@ -717,6 +723,11 @@
    "t": "2026-12-19T18:54:11+05:30",
    "level": "info",
    "msg": "Making episode D14-PM (Day 14: Team vs Negativity Monster)"
+  },
+  {
+   "t": "2026-12-19T18:55:00+05:30",
+   "level": "info",
+   "msg": "D14-PM video ready (29.23s)"
   }
  ],
  "blocklist": []
