@@ -155,6 +155,12 @@
   },
   "D15-AM": {
    "status": "missed"
+  },
+  "D15-PM": {
+   "kind": "pm",
+   "status": "rendering",
+   "started": "2026-12-20T19:03:16+05:30",
+   "error": null
   }
  },
  "users": {},
@@ -771,6 +777,11 @@
    "t": "2026-12-20T18:18:12+05:30",
    "level": "info",
    "msg": "No episode due right now."
+  },
+  {
+   "t": "2026-12-20T19:03:16+05:30",
+   "level": "info",
+   "msg": "Making episode D15-PM (Day 15: Team vs Tension Monster)"
   }
  ],
  "blocklist": []
