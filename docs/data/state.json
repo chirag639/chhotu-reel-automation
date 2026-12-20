@@ -158,9 +158,15 @@
   },
   "D15-PM": {
    "kind": "pm",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-20T19:03:16+05:30",
-   "error": null
+   "error": null,
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D15-PM.mp4",
+   "thumb": "thumbs/D15-PM.jpg",
+   "duration": 28.75,
+   "caption": "DAY 15 | TENSION MONSTER vs TEAM CHHOTU ⚔️\n\n\n🗝️ Chaabi 15/26 | 👾 4,230 monsters baaki\n💬 COMMENT mein apna username likho — agli video mein tumhara naam aayega!\n\n#ChhotuVsMonsters #1january #newyear2027 #animation #cartoon #hindi #reels #trending #motivation",
+   "names": [],
+   "top": null
   }
  },
  "users": {},
@@ -782,6 +788,11 @@
    "t": "2026-12-20T19:03:16+05:30",
    "level": "info",
    "msg": "Making episode D15-PM (Day 15: Team vs Tension Monster)"
+  },
+  {
+   "t": "2026-12-20T19:03:52+05:30",
+   "level": "info",
+   "msg": "D15-PM video ready (28.75s)"
   }
  ],
  "blocklist": []
