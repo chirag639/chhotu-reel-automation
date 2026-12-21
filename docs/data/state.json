@@ -823,6 +823,11 @@
    "t": "2026-12-21T05:06:57+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
+   "t": "2026-12-21T11:14:54+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
  ],
  "blocklist": []
