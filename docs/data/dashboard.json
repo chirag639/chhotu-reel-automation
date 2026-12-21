@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:35:19+05:30",
+ "updated": "2026-12-21T21:36:13+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -340,7 +340,11 @@
    "title": "Day 16: Team vs Fizoolkharchi Monster",
    "boss": "FIZOOLKHARCHI MONSTER",
    "post_at": "2026-12-21T19:30:00+05:30",
-   "status": "rendering"
+   "status": "ready",
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D16-PM.mp4",
+   "thumb": "thumbs/D16-PM.jpg",
+   "duration": 29.29,
+   "names": []
   },
   {
    "id": "D17-AM",
@@ -549,6 +553,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-21T21:36:13+05:30",
+   "level": "info",
+   "msg": "D16-PM video ready (29.29s)"
+  },
   {
    "t": "2026-12-21T21:35:19+05:30",
    "level": "info",
@@ -843,11 +852,6 @@
    "t": "2026-12-16T12:18:51+05:30",
    "level": "info",
    "msg": "D11-AM video ready (27.09s)"
-  },
-  {
-   "t": "2026-12-16T12:18:19+05:30",
-   "level": "info",
-   "msg": "Making episode D11-AM (Day 11: Scroll Monster aa gaya!)"
   }
  ]
 }
