@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:59:05+05:30",
+ "updated": "2026-12-21T21:35:19+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -340,7 +340,7 @@
    "title": "Day 16: Team vs Fizoolkharchi Monster",
    "boss": "FIZOOLKHARCHI MONSTER",
    "post_at": "2026-12-21T19:30:00+05:30",
-   "status": "missed"
+   "status": "rendering"
   },
   {
    "id": "D17-AM",
@@ -549,6 +549,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-21T21:35:19+05:30",
+   "level": "info",
+   "msg": "Making episode D16-PM (Day 16: Team vs Fizoolkharchi Monster)"
+  },
   {
    "t": "2026-12-21T20:59:05+05:30",
    "level": "warn",
@@ -843,11 +848,6 @@
    "t": "2026-12-16T12:18:19+05:30",
    "level": "info",
    "msg": "Making episode D11-AM (Day 11: Scroll Monster aa gaya!)"
-  },
-  {
-   "t": "2026-12-16T11:28:10+05:30",
-   "level": "warn",
-   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
  ]
 }
