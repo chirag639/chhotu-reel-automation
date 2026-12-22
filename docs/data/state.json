@@ -185,7 +185,7 @@
   },
   "D17-PM": {
    "kind": "pm",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-22T20:37:08+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D17-PM.mp4",
@@ -920,6 +920,11 @@
    "t": "2026-12-22T20:37:08+05:30",
    "level": "info",
    "msg": "Making episode D17-PM (Day 17: Team vs Gossip Monster)"
+  },
+  {
+   "t": "2026-12-22T20:37:44+05:30",
+   "level": "info",
+   "msg": "D17-PM video ready (28.98s)"
   }
  ],
  "blocklist": []
