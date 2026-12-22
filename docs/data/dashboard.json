@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:16:30+05:30",
+ "updated": "2026-12-22T20:02:40+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,12 +11,12 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D17-AM",
+  "id": "D18-AM",
   "kind": "am",
-  "day": 17,
-  "title": "Day 17: Gossip Monster aa gaya!",
-  "boss": "GOSSIP MONSTER",
-  "post_at": "2026-12-22T12:30:00+05:30",
+  "day": 18,
+  "title": "Day 18: Ghamand Monster aa gaya!",
+  "boss": "GHAMAND MONSTER",
+  "post_at": "2026-12-23T12:30:00+05:30",
   "status": "scheduled"
  },
  "episodes": [
@@ -353,7 +353,7 @@
    "title": "Day 17: Gossip Monster aa gaya!",
    "boss": "GOSSIP MONSTER",
    "post_at": "2026-12-22T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "missed"
   },
   {
    "id": "D17-PM",
@@ -362,7 +362,7 @@
    "title": "Day 17: Team vs Gossip Monster",
    "boss": "GOSSIP MONSTER",
    "post_at": "2026-12-22T19:30:00+05:30",
-   "status": "scheduled"
+   "status": "rendering"
   },
   {
    "id": "D18-AM",
@@ -553,6 +553,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-22T20:02:40+05:30",
+   "level": "info",
+   "msg": "Making episode D17-PM (Day 17: Team vs Gossip Monster)"
+  },
   {
    "t": "2026-12-22T12:16:30+05:30",
    "level": "warn",
@@ -845,11 +850,6 @@
   },
   {
    "t": "2026-12-16T23:37:37+05:30",
-   "level": "info",
-   "msg": "No episode due right now."
-  },
-  {
-   "t": "2026-12-16T23:01:56+05:30",
    "level": "info",
    "msg": "No episode due right now."
   }

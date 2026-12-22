@@ -182,6 +182,12 @@
    "caption": "DAY 16 | FIZOOLKHARCHI MONSTER vs TEAM CHHOTU ⚔️\n\n\n🗝️ Chaabi 16/26 | 👾 3,850 monsters baaki\n💬 COMMENT mein apna username likho — agli video mein tumhara naam aayega!\n\n#ChhotuVsMonsters #1january #newyear2027 #animation #cartoon #hindi #reels #trending #motivation",
    "names": [],
    "top": null
+  },
+  "D17-PM": {
+   "kind": "pm",
+   "status": "rendering",
+   "started": "2026-12-22T20:02:40+05:30",
+   "error": null
   }
  },
  "users": {},
@@ -888,6 +894,11 @@
    "t": "2026-12-22T12:16:30+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
+   "t": "2026-12-22T20:02:40+05:30",
+   "level": "info",
+   "msg": "Making episode D17-PM (Day 17: Team vs Gossip Monster)"
   }
  ],
  "blocklist": []
