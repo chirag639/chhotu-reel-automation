@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:02:40+05:30",
+ "updated": "2026-12-22T20:04:46+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -362,7 +362,11 @@
    "title": "Day 17: Team vs Gossip Monster",
    "boss": "GOSSIP MONSTER",
    "post_at": "2026-12-22T19:30:00+05:30",
-   "status": "rendering"
+   "status": "ready",
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D17-PM.mp4",
+   "thumb": "thumbs/D17-PM.jpg",
+   "duration": 28.98,
+   "names": []
   },
   {
    "id": "D18-AM",
@@ -553,6 +557,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-22T20:04:46+05:30",
+   "level": "info",
+   "msg": "D17-PM video ready (28.98s)"
+  },
   {
    "t": "2026-12-22T20:02:40+05:30",
    "level": "info",
@@ -845,11 +854,6 @@
   },
   {
    "t": "2026-12-17T03:26:09+05:30",
-   "level": "info",
-   "msg": "No episode due right now."
-  },
-  {
-   "t": "2026-12-16T23:37:37+05:30",
    "level": "info",
    "msg": "No episode due right now."
   }

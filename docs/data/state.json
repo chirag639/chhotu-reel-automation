@@ -185,9 +185,15 @@
   },
   "D17-PM": {
    "kind": "pm",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-22T20:02:40+05:30",
-   "error": null
+   "error": null,
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D17-PM.mp4",
+   "thumb": "thumbs/D17-PM.jpg",
+   "duration": 28.98,
+   "caption": "DAY 17 | GOSSIP MONSTER vs TEAM CHHOTU ⚔️\n\n\n🗝️ Chaabi 17/26 | 👾 3,460 monsters baaki\n💬 COMMENT mein apna username likho — agli video mein tumhara naam aayega!\n\n#ChhotuVsMonsters #1january #newyear2027 #animation #cartoon #hindi #reels #trending #motivation",
+   "names": [],
+   "top": null
   }
  },
  "users": {},
@@ -899,6 +905,11 @@
    "t": "2026-12-22T20:02:40+05:30",
    "level": "info",
    "msg": "Making episode D17-PM (Day 17: Team vs Gossip Monster)"
+  },
+  {
+   "t": "2026-12-22T20:04:46+05:30",
+   "level": "info",
+   "msg": "D17-PM video ready (28.98s)"
   }
  ],
  "blocklist": []
