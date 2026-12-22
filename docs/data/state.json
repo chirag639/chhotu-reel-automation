@@ -185,8 +185,8 @@
   },
   "D17-PM": {
    "kind": "pm",
-   "status": "ready",
-   "started": "2026-12-22T20:02:40+05:30",
+   "status": "rendering",
+   "started": "2026-12-22T20:37:08+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D17-PM.mp4",
    "thumb": "thumbs/D17-PM.jpg",
@@ -915,6 +915,11 @@
    "t": "2026-12-22T20:04:48+05:30",
    "level": "warn",
    "msg": "D17-PM: Instagram not connected - video saved for manual posting"
+  },
+  {
+   "t": "2026-12-22T20:37:08+05:30",
+   "level": "info",
+   "msg": "Making episode D17-PM (Day 17: Team vs Gossip Monster)"
   }
  ],
  "blocklist": []
