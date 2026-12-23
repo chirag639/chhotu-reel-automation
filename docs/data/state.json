@@ -200,6 +200,12 @@
   },
   "D18-AM": {
    "status": "missed"
+  },
+  "D18-PM": {
+   "kind": "pm",
+   "status": "rendering",
+   "started": "2026-12-23T19:45:51+05:30",
+   "error": null
   }
  },
  "users": {},
@@ -966,6 +972,11 @@
    "t": "2026-12-23T17:01:23+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
+   "t": "2026-12-23T19:45:51+05:30",
+   "level": "info",
+   "msg": "Making episode D18-PM (Day 18: Team vs Ghamand Monster)"
   }
  ],
  "blocklist": []
