@@ -203,7 +203,7 @@
   },
   "D18-PM": {
    "kind": "pm",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-23T20:29:17+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D18-PM.mp4",
@@ -998,6 +998,11 @@
    "t": "2026-12-23T20:29:17+05:30",
    "level": "info",
    "msg": "Making episode D18-PM (Day 18: Team vs Ghamand Monster)"
+  },
+  {
+   "t": "2026-12-23T20:29:59+05:30",
+   "level": "info",
+   "msg": "D18-PM video ready (28.56s)"
   }
  ],
  "blocklist": []
