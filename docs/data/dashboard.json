@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:47:05+05:30",
+ "updated": "2026-12-23T20:29:17+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,17 +11,13 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D18-PM",
-  "kind": "pm",
-  "day": 18,
-  "title": "Day 18: Team vs Ghamand Monster",
-  "boss": "GHAMAND MONSTER",
-  "post_at": "2026-12-23T19:30:00+05:30",
-  "status": "ready",
-  "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D18-PM.mp4",
-  "thumb": "thumbs/D18-PM.jpg",
-  "duration": 28.56,
-  "names": []
+  "id": "D19-AM",
+  "kind": "am",
+  "day": 19,
+  "title": "Day 19: Boriyat Monster aa gaya!",
+  "boss": "BORIYAT MONSTER",
+  "post_at": "2026-12-24T12:30:00+05:30",
+  "status": "scheduled"
  },
  "episodes": [
   {
@@ -388,7 +384,7 @@
    "title": "Day 18: Team vs Ghamand Monster",
    "boss": "GHAMAND MONSTER",
    "post_at": "2026-12-23T19:30:00+05:30",
-   "status": "ready",
+   "status": "rendering",
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D18-PM.mp4",
    "thumb": "thumbs/D18-PM.jpg",
    "duration": 28.56,
@@ -565,6 +561,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-23T20:29:17+05:30",
+   "level": "info",
+   "msg": "Making episode D18-PM (Day 18: Team vs Ghamand Monster)"
+  },
   {
    "t": "2026-12-23T19:47:03+05:30",
    "level": "warn",
@@ -857,11 +858,6 @@
   },
   {
    "t": "2026-12-18T05:09:24+05:30",
-   "level": "warn",
-   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
-  },
-  {
-   "t": "2026-12-18T00:32:55+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
