@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:31:46+05:30",
+ "updated": "2026-12-24T01:13:13+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -562,6 +562,11 @@
  "total_episodes": 54,
  "log": [
   {
+   "t": "2026-12-24T01:13:13+05:30",
+   "level": "info",
+   "msg": "No episode due right now."
+  },
+  {
    "t": "2026-12-24T00:31:46+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
@@ -855,11 +860,6 @@
    "t": "2026-12-18T18:47:36+05:30",
    "level": "info",
    "msg": "D13-PM video ready (28.74s)"
-  },
-  {
-   "t": "2026-12-18T18:46:49+05:30",
-   "level": "info",
-   "msg": "Making episode D13-PM (Day 13: Team vs Shortcut Monster)"
   }
  ]
 }
