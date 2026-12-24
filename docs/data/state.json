@@ -215,9 +215,15 @@
   },
   "D19-PM": {
    "kind": "pm",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-24T19:48:23+05:30",
-   "error": null
+   "error": null,
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D19-PM.mp4",
+   "thumb": "thumbs/D19-PM.jpg",
+   "duration": 28.55,
+   "caption": "DAY 19 | BORIYAT MONSTER vs TEAM CHHOTU ⚔️\n\n\n🗝️ Chaabi 19/26 | 👾 2,690 monsters baaki\n💬 COMMENT mein apna username likho — agli video mein tumhara naam aayega!\n\n#ChhotuVsMonsters #1january #newyear2027 #animation #cartoon #hindi #reels #trending #motivation",
+   "names": [],
+   "top": null
   }
  },
  "users": {},
@@ -1044,6 +1050,11 @@
    "t": "2026-12-24T19:48:23+05:30",
    "level": "info",
    "msg": "Making episode D19-PM (Day 19: Team vs Boriyat Monster)"
+  },
+  {
+   "t": "2026-12-24T19:49:12+05:30",
+   "level": "info",
+   "msg": "D19-PM video ready (28.55s)"
   }
  ],
  "blocklist": []
