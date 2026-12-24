@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:26:14+05:30",
+ "updated": "2026-12-24T20:27:01+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -406,7 +406,7 @@
    "title": "Day 19: Team vs Boriyat Monster",
    "boss": "BORIYAT MONSTER",
    "post_at": "2026-12-24T19:30:00+05:30",
-   "status": "rendering",
+   "status": "ready",
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D19-PM.mp4",
    "thumb": "thumbs/D19-PM.jpg",
    "duration": 28.55,
@@ -565,6 +565,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-24T20:27:01+05:30",
+   "level": "info",
+   "msg": "D19-PM video ready (28.55s)"
+  },
   {
    "t": "2026-12-24T20:26:14+05:30",
    "level": "info",
@@ -857,11 +862,6 @@
   },
   {
    "t": "2026-12-19T05:13:54+05:30",
-   "level": "warn",
-   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
-  },
-  {
-   "t": "2026-12-19T00:27:45+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
