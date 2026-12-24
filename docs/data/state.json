@@ -1055,6 +1055,11 @@
    "t": "2026-12-24T19:49:12+05:30",
    "level": "info",
    "msg": "D19-PM video ready (28.55s)"
+  },
+  {
+   "t": "2026-12-24T19:49:13+05:30",
+   "level": "warn",
+   "msg": "D19-PM: Instagram not connected - video saved for manual posting"
   }
  ],
  "blocklist": []
