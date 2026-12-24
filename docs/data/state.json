@@ -215,8 +215,8 @@
   },
   "D19-PM": {
    "kind": "pm",
-   "status": "ready",
-   "started": "2026-12-24T19:48:23+05:30",
+   "status": "rendering",
+   "started": "2026-12-24T20:26:14+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D19-PM.mp4",
    "thumb": "thumbs/D19-PM.jpg",
@@ -1060,6 +1060,11 @@
    "t": "2026-12-24T19:49:13+05:30",
    "level": "warn",
    "msg": "D19-PM: Instagram not connected - video saved for manual posting"
+  },
+  {
+   "t": "2026-12-24T20:26:14+05:30",
+   "level": "info",
+   "msg": "Making episode D19-PM (Day 19: Team vs Boriyat Monster)"
   }
  ],
  "blocklist": []
