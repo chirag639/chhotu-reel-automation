@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:36:14+05:30",
+ "updated": "2026-12-25T19:22:34+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,12 +11,12 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D20-AM",
-  "kind": "am",
+  "id": "D20-PM",
+  "kind": "pm",
   "day": 20,
-  "title": "Day 20: Distraction Monster aa gaya!",
+  "title": "Day 20: Team vs Distraction Monster",
   "boss": "DISTRACTION MONSTER",
-  "post_at": "2026-12-25T12:30:00+05:30",
+  "post_at": "2026-12-25T19:30:00+05:30",
   "status": "scheduled"
  },
  "episodes": [
@@ -419,7 +419,7 @@
    "title": "Day 20: Distraction Monster aa gaya!",
    "boss": "DISTRACTION MONSTER",
    "post_at": "2026-12-25T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "missed"
   },
   {
    "id": "D20-PM",
@@ -565,6 +565,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-25T19:22:34+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
   {
    "t": "2026-12-25T11:36:14+05:30",
    "level": "warn",
@@ -859,11 +864,6 @@
    "t": "2026-12-19T22:38:35+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
-  },
-  {
-   "t": "2026-12-19T18:55:02+05:30",
-   "level": "warn",
-   "msg": "D14-PM: Instagram not connected - video saved for manual posting"
   }
  ]
 }
