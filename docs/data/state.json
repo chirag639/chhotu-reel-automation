@@ -230,6 +230,12 @@
   },
   "D20-AM": {
    "status": "missed"
+  },
+  "D20-PM": {
+   "kind": "pm",
+   "status": "rendering",
+   "started": "2026-12-25T19:45:01+05:30",
+   "error": null
   }
  },
  "users": {},
@@ -1111,6 +1117,11 @@
    "t": "2026-12-25T19:22:34+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
+   "t": "2026-12-25T19:45:01+05:30",
+   "level": "info",
+   "msg": "Making episode D20-PM (Day 20: Team vs Distraction Monster)"
   }
  ],
  "blocklist": []
