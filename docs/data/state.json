@@ -233,8 +233,8 @@
   },
   "D20-PM": {
    "kind": "pm",
-   "status": "ready",
-   "started": "2026-12-25T19:45:01+05:30",
+   "status": "rendering",
+   "started": "2026-12-25T20:24:31+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D20-PM.mp4",
    "thumb": "thumbs/D20-PM.jpg",
@@ -1138,6 +1138,11 @@
    "t": "2026-12-25T19:45:49+05:30",
    "level": "warn",
    "msg": "D20-PM: Instagram not connected - video saved for manual posting"
+  },
+  {
+   "t": "2026-12-25T20:24:31+05:30",
+   "level": "info",
+   "msg": "Making episode D20-PM (Day 20: Team vs Distraction Monster)"
   }
  ],
  "blocklist": []

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:45:51+05:30",
+ "updated": "2026-12-25T20:24:31+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,17 +11,13 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D20-PM",
-  "kind": "pm",
-  "day": 20,
-  "title": "Day 20: Team vs Distraction Monster",
-  "boss": "DISTRACTION MONSTER",
-  "post_at": "2026-12-25T19:30:00+05:30",
-  "status": "ready",
-  "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D20-PM.mp4",
-  "thumb": "thumbs/D20-PM.jpg",
-  "duration": 29.19,
-  "names": []
+  "id": "D21-AM",
+  "kind": "am",
+  "day": 21,
+  "title": "Day 21: Jalan Monster aa gaya!",
+  "boss": "JALAN MONSTER",
+  "post_at": "2026-12-26T12:30:00+05:30",
+  "status": "scheduled"
  },
  "episodes": [
   {
@@ -432,7 +428,7 @@
    "title": "Day 20: Team vs Distraction Monster",
    "boss": "DISTRACTION MONSTER",
    "post_at": "2026-12-25T19:30:00+05:30",
-   "status": "ready",
+   "status": "rendering",
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D20-PM.mp4",
    "thumb": "thumbs/D20-PM.jpg",
    "duration": 29.19,
@@ -573,6 +569,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-25T20:24:31+05:30",
+   "level": "info",
+   "msg": "Making episode D20-PM (Day 20: Team vs Distraction Monster)"
+  },
   {
    "t": "2026-12-25T19:45:49+05:30",
    "level": "warn",
@@ -865,11 +866,6 @@
   },
   {
    "t": "2026-12-20T06:30:15+05:30",
-   "level": "warn",
-   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
-  },
-  {
-   "t": "2026-12-20T02:52:29+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
