@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:25:14+05:30",
+ "updated": "2026-12-26T00:58:16+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -570,6 +570,11 @@
  "total_episodes": 54,
  "log": [
   {
+   "t": "2026-12-26T00:58:16+05:30",
+   "level": "info",
+   "msg": "No episode due right now."
+  },
+  {
    "t": "2026-12-25T20:25:13+05:30",
    "level": "warn",
    "msg": "D20-PM: Instagram not connected - video saved for manual posting"
@@ -863,11 +868,6 @@
    "t": "2026-12-20T19:03:16+05:30",
    "level": "info",
    "msg": "Making episode D15-PM (Day 15: Team vs Tension Monster)"
-  },
-  {
-   "t": "2026-12-20T18:18:12+05:30",
-   "level": "info",
-   "msg": "No episode due right now."
   }
  ]
 }
