@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:24:31+05:30",
+ "updated": "2026-12-25T20:25:11+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -428,7 +428,7 @@
    "title": "Day 20: Team vs Distraction Monster",
    "boss": "DISTRACTION MONSTER",
    "post_at": "2026-12-25T19:30:00+05:30",
-   "status": "rendering",
+   "status": "ready",
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D20-PM.mp4",
    "thumb": "thumbs/D20-PM.jpg",
    "duration": 29.19,
@@ -569,6 +569,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-25T20:25:11+05:30",
+   "level": "info",
+   "msg": "D20-PM video ready (29.19s)"
+  },
   {
    "t": "2026-12-25T20:24:31+05:30",
    "level": "info",
@@ -861,11 +866,6 @@
   },
   {
    "t": "2026-12-20T13:44:30+05:30",
-   "level": "warn",
-   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
-  },
-  {
-   "t": "2026-12-20T06:30:15+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }

@@ -233,7 +233,7 @@
   },
   "D20-PM": {
    "kind": "pm",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-25T20:24:31+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D20-PM.mp4",
@@ -1143,6 +1143,11 @@
    "t": "2026-12-25T20:24:31+05:30",
    "level": "info",
    "msg": "Making episode D20-PM (Day 20: Team vs Distraction Monster)"
+  },
+  {
+   "t": "2026-12-25T20:25:11+05:30",
+   "level": "info",
+   "msg": "D20-PM video ready (29.19s)"
   }
  ],
  "blocklist": []
