@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:45:01+05:30",
+ "updated": "2026-12-25T19:45:47+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -17,7 +17,11 @@
   "title": "Day 20: Team vs Distraction Monster",
   "boss": "DISTRACTION MONSTER",
   "post_at": "2026-12-25T19:30:00+05:30",
-  "status": "rendering"
+  "status": "ready",
+  "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D20-PM.mp4",
+  "thumb": "thumbs/D20-PM.jpg",
+  "duration": 29.19,
+  "names": []
  },
  "episodes": [
   {
@@ -428,7 +432,11 @@
    "title": "Day 20: Team vs Distraction Monster",
    "boss": "DISTRACTION MONSTER",
    "post_at": "2026-12-25T19:30:00+05:30",
-   "status": "rendering"
+   "status": "ready",
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D20-PM.mp4",
+   "thumb": "thumbs/D20-PM.jpg",
+   "duration": 29.19,
+   "names": []
   },
   {
    "id": "D21-AM",
@@ -565,6 +573,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-25T19:45:47+05:30",
+   "level": "info",
+   "msg": "D20-PM video ready (29.19s)"
+  },
   {
    "t": "2026-12-25T19:45:01+05:30",
    "level": "info",
@@ -857,11 +870,6 @@
   },
   {
    "t": "2026-12-19T23:56:48+05:30",
-   "level": "info",
-   "msg": "No episode due right now."
-  },
-  {
-   "t": "2026-12-19T23:25:02+05:30",
    "level": "info",
    "msg": "No episode due right now."
   }
