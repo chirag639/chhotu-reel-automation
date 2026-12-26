@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:48:10+05:30",
+ "updated": "2026-12-26T19:48:12+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -578,6 +578,11 @@
  "total_episodes": 54,
  "log": [
   {
+   "t": "2026-12-26T19:48:12+05:30",
+   "level": "warn",
+   "msg": "D21-PM: Instagram not connected - video saved for manual posting"
+  },
+  {
    "t": "2026-12-26T19:48:10+05:30",
    "level": "info",
    "msg": "D21-PM video ready (28.1s)"
@@ -871,11 +876,6 @@
    "t": "2026-12-21T21:36:13+05:30",
    "level": "info",
    "msg": "D16-PM video ready (29.29s)"
-  },
-  {
-   "t": "2026-12-21T21:35:19+05:30",
-   "level": "info",
-   "msg": "Making episode D16-PM (Day 16: Team vs Fizoolkharchi Monster)"
   }
  ]
 }
