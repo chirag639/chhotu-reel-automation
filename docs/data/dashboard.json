@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:48:14+05:30",
+ "updated": "2026-12-26T23:54:29+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,17 +11,13 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D21-PM",
-  "kind": "pm",
-  "day": 21,
-  "title": "Day 21: Team vs Jalan Monster",
-  "boss": "JALAN MONSTER",
-  "post_at": "2026-12-26T19:30:00+05:30",
-  "status": "ready",
-  "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D21-PM.mp4",
-  "thumb": "thumbs/D21-PM.jpg",
-  "duration": 28.1,
-  "names": []
+  "id": "D22-AM",
+  "kind": "am",
+  "day": 22,
+  "title": "Day 22: Bhulakkad Monster aa gaya!",
+  "boss": "BHULAKKAD MONSTER",
+  "post_at": "2026-12-27T12:30:00+05:30",
+  "status": "scheduled"
  },
  "episodes": [
   {
@@ -578,6 +574,11 @@
  "total_episodes": 54,
  "log": [
   {
+   "t": "2026-12-26T23:54:29+05:30",
+   "level": "info",
+   "msg": "No episode due right now."
+  },
+  {
    "t": "2026-12-26T19:48:12+05:30",
    "level": "warn",
    "msg": "D21-PM: Instagram not connected - video saved for manual posting"
@@ -871,11 +872,6 @@
    "t": "2026-12-21T21:36:15+05:30",
    "level": "warn",
    "msg": "D16-PM: Instagram not connected - video saved for manual posting"
-  },
-  {
-   "t": "2026-12-21T21:36:13+05:30",
-   "level": "info",
-   "msg": "D16-PM video ready (29.29s)"
   }
  ]
 }
