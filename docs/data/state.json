@@ -248,8 +248,8 @@
   },
   "D21-PM": {
    "kind": "pm",
-   "status": "ready",
-   "started": "2026-12-26T19:09:42+05:30",
+   "status": "rendering",
+   "started": "2026-12-26T19:47:28+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D21-PM.mp4",
    "thumb": "thumbs/D21-PM.jpg",
@@ -1213,6 +1213,11 @@
    "t": "2026-12-26T19:10:29+05:30",
    "level": "warn",
    "msg": "D21-PM: Instagram not connected - video saved for manual posting"
+  },
+  {
+   "t": "2026-12-26T19:47:28+05:30",
+   "level": "info",
+   "msg": "Making episode D21-PM (Day 21: Team vs Jalan Monster)"
   }
  ],
  "blocklist": []
