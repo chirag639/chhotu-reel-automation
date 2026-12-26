@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:09:42+05:30",
+ "updated": "2026-12-26T19:10:27+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -17,7 +17,11 @@
   "title": "Day 21: Team vs Jalan Monster",
   "boss": "JALAN MONSTER",
   "post_at": "2026-12-26T19:30:00+05:30",
-  "status": "rendering"
+  "status": "ready",
+  "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D21-PM.mp4",
+  "thumb": "thumbs/D21-PM.jpg",
+  "duration": 28.1,
+  "names": []
  },
  "episodes": [
   {
@@ -450,7 +454,11 @@
    "title": "Day 21: Team vs Jalan Monster",
    "boss": "JALAN MONSTER",
    "post_at": "2026-12-26T19:30:00+05:30",
-   "status": "rendering"
+   "status": "ready",
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D21-PM.mp4",
+   "thumb": "thumbs/D21-PM.jpg",
+   "duration": 28.1,
+   "names": []
   },
   {
    "id": "D22-AM",
@@ -569,6 +577,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-26T19:10:27+05:30",
+   "level": "info",
+   "msg": "D21-PM video ready (28.1s)"
+  },
   {
    "t": "2026-12-26T19:09:42+05:30",
    "level": "info",
@@ -861,11 +874,6 @@
   },
   {
    "t": "2026-12-21T05:06:57+05:30",
-   "level": "warn",
-   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
-  },
-  {
-   "t": "2026-12-21T01:36:40+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
