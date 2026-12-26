@@ -245,6 +245,12 @@
   },
   "D21-AM": {
    "status": "missed"
+  },
+  "D21-PM": {
+   "kind": "pm",
+   "status": "rendering",
+   "started": "2026-12-26T19:09:42+05:30",
+   "error": null
   }
  },
  "users": {},
@@ -1186,6 +1192,11 @@
    "t": "2026-12-26T18:40:21+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
+   "t": "2026-12-26T19:09:42+05:30",
+   "level": "info",
+   "msg": "Making episode D21-PM (Day 21: Team vs Jalan Monster)"
   }
  ],
  "blocklist": []
