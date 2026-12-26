@@ -248,7 +248,7 @@
   },
   "D21-PM": {
    "kind": "pm",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-26T19:47:28+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D21-PM.mp4",
@@ -1218,6 +1218,11 @@
    "t": "2026-12-26T19:47:28+05:30",
    "level": "info",
    "msg": "Making episode D21-PM (Day 21: Team vs Jalan Monster)"
+  },
+  {
+   "t": "2026-12-26T19:48:10+05:30",
+   "level": "info",
+   "msg": "D21-PM video ready (28.1s)"
   }
  ],
  "blocklist": []
