@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:27:21+05:30",
+ "updated": "2026-12-26T18:40:21+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,12 +11,12 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D21-AM",
-  "kind": "am",
+  "id": "D21-PM",
+  "kind": "pm",
   "day": 21,
-  "title": "Day 21: Jalan Monster aa gaya!",
+  "title": "Day 21: Team vs Jalan Monster",
   "boss": "JALAN MONSTER",
-  "post_at": "2026-12-26T12:30:00+05:30",
+  "post_at": "2026-12-26T19:30:00+05:30",
   "status": "scheduled"
  },
  "episodes": [
@@ -441,7 +441,7 @@
    "title": "Day 21: Jalan Monster aa gaya!",
    "boss": "JALAN MONSTER",
    "post_at": "2026-12-26T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "missed"
   },
   {
    "id": "D21-PM",
@@ -569,6 +569,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-26T18:40:21+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
   {
    "t": "2026-12-26T11:27:21+05:30",
    "level": "warn",
@@ -861,11 +866,6 @@
   },
   {
    "t": "2026-12-20T23:53:11+05:30",
-   "level": "info",
-   "msg": "No episode due right now."
-  },
-  {
-   "t": "2026-12-20T23:27:22+05:30",
    "level": "info",
    "msg": "No episode due right now."
   }
