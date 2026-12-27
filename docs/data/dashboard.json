@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:25:40+05:30",
+ "updated": "2026-12-27T20:11:36+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -472,8 +472,7 @@
    "title": "Day 22: Team vs Bhulakkad Monster",
    "boss": "BHULAKKAD MONSTER",
    "post_at": "2026-12-27T19:30:00+05:30",
-   "status": "failed",
-   "error": "render: TTS failed for line 5: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md"
+   "status": "rendering"
   },
   {
    "id": "D23-AM",
@@ -574,6 +573,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-27T20:11:36+05:30",
+   "level": "info",
+   "msg": "Making episode D22-PM (Day 22: Team vs Bhulakkad Monster)"
+  },
   {
    "t": "2026-12-27T19:25:39+05:30",
    "level": "error",
@@ -868,11 +872,6 @@
    "t": "2026-12-22T20:04:48+05:30",
    "level": "warn",
    "msg": "D17-PM: Instagram not connected - video saved for manual posting"
-  },
-  {
-   "t": "2026-12-22T20:04:46+05:30",
-   "level": "info",
-   "msg": "D17-PM video ready (28.98s)"
   }
  ]
 }
