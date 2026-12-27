@@ -260,6 +260,12 @@
   },
   "D22-AM": {
    "status": "missed"
+  },
+  "D22-PM": {
+   "kind": "pm",
+   "status": "rendering",
+   "started": "2026-12-27T19:24:23+05:30",
+   "error": null
   }
  },
  "users": {},
@@ -1261,6 +1267,11 @@
    "t": "2026-12-27T18:53:36+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
+   "t": "2026-12-27T19:24:23+05:30",
+   "level": "info",
+   "msg": "Making episode D22-PM (Day 22: Team vs Bhulakkad Monster)"
   }
  ],
  "blocklist": []
