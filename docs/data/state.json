@@ -263,9 +263,9 @@
   },
   "D22-PM": {
    "kind": "pm",
-   "status": "rendering",
+   "status": "failed",
    "started": "2026-12-27T19:24:23+05:30",
-   "error": null
+   "error": "render: TTS failed for line 5: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md"
   }
  },
  "users": {},
@@ -1272,6 +1272,11 @@
    "t": "2026-12-27T19:24:23+05:30",
    "level": "info",
    "msg": "Making episode D22-PM (Day 22: Team vs Bhulakkad Monster)"
+  },
+  {
+   "t": "2026-12-27T19:25:39+05:30",
+   "level": "error",
+   "msg": "D22-PM render failed: TTS failed for line 5: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md\nn future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/chhotu-reel-automation/chhotu-reel-automation/engine/tts.py\", line 37, in _all\n    raise RuntimeError(f'TTS failed for line {i}: {last}')\nRuntimeError: TTS failed for line 5: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md\n"
   }
  ],
  "blocklist": []
