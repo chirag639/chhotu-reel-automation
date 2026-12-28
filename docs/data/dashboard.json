@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:12:25+05:30",
+ "updated": "2026-12-28T22:57:49+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,12 +11,12 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D23-AM",
+  "id": "D24-AM",
   "kind": "am",
-  "day": 23,
-  "title": "Day 23: Timepass Monster aa gaya!",
-  "boss": "TIMEPASS MONSTER",
-  "post_at": "2026-12-28T12:30:00+05:30",
+  "day": 24,
+  "title": "Day 24: Give Up Monster aa gaya!",
+  "boss": "GIVE UP MONSTER",
+  "post_at": "2026-12-29T12:30:00+05:30",
   "status": "scheduled"
  },
  "episodes": [
@@ -482,7 +482,7 @@
    "title": "Day 23: Timepass Monster aa gaya!",
    "boss": "TIMEPASS MONSTER",
    "post_at": "2026-12-28T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "missed"
   },
   {
    "id": "D23-PM",
@@ -491,7 +491,7 @@
    "title": "Day 23: Team vs Timepass Monster",
    "boss": "TIMEPASS MONSTER",
    "post_at": "2026-12-28T19:30:00+05:30",
-   "status": "scheduled"
+   "status": "missed"
   },
   {
    "id": "D24-AM",
@@ -574,6 +574,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-28T22:57:49+05:30",
+   "level": "info",
+   "msg": "No episode due right now."
+  },
   {
    "t": "2026-12-28T12:12:25+05:30",
    "level": "warn",
@@ -868,11 +873,6 @@
    "t": "2026-12-23T02:59:52+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
-  },
-  {
-   "t": "2026-12-23T02:08:44+05:30",
-   "level": "info",
-   "msg": "No episode due right now."
   }
  ]
 }

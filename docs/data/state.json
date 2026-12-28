@@ -266,6 +266,12 @@
    "status": "failed",
    "started": "2026-12-27T20:11:36+05:30",
    "error": "render: TTS failed for line 5: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md"
+  },
+  "D23-AM": {
+   "status": "missed"
+  },
+  "D23-PM": {
+   "status": "missed"
   }
  },
  "users": {},
@@ -1312,6 +1318,11 @@
    "t": "2026-12-28T12:12:25+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
+   "t": "2026-12-28T22:57:49+05:30",
+   "level": "info",
+   "msg": "No episode due right now."
   }
  ],
  "blocklist": []
