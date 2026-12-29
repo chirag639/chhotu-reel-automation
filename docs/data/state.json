@@ -275,6 +275,12 @@
   },
   "D24-AM": {
    "status": "missed"
+  },
+  "D24-PM": {
+   "kind": "pm",
+   "status": "rendering",
+   "started": "2026-12-29T20:53:58+05:30",
+   "error": null
   }
  },
  "users": {},
@@ -1356,6 +1362,11 @@
    "t": "2026-12-29T18:07:07+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
+   "t": "2026-12-29T20:53:58+05:30",
+   "level": "info",
+   "msg": "Making episode D24-PM (Day 24: Team vs Give Up Monster)"
   }
  ],
  "blocklist": []
