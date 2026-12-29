@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:53:58+05:30",
+ "updated": "2026-12-29T20:56:56+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -509,7 +509,11 @@
    "title": "Day 24: Team vs Give Up Monster",
    "boss": "GIVE UP MONSTER",
    "post_at": "2026-12-29T19:30:00+05:30",
-   "status": "rendering"
+   "status": "ready",
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D24-PM.mp4",
+   "thumb": "thumbs/D24-PM.jpg",
+   "duration": 29.07,
+   "names": []
   },
   {
    "id": "D25-AM",
@@ -574,6 +578,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-29T20:56:56+05:30",
+   "level": "info",
+   "msg": "D24-PM video ready (29.07s)"
+  },
   {
    "t": "2026-12-29T20:53:58+05:30",
    "level": "info",
@@ -868,11 +877,6 @@
    "t": "2026-12-23T20:30:01+05:30",
    "level": "warn",
    "msg": "D18-PM: Instagram not connected - video saved for manual posting"
-  },
-  {
-   "t": "2026-12-23T20:29:59+05:30",
-   "level": "info",
-   "msg": "D18-PM video ready (28.56s)"
   }
  ]
 }
