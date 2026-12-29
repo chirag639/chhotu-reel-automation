@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:29:06+05:30",
+ "updated": "2026-12-29T18:07:07+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,12 +11,12 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D24-AM",
-  "kind": "am",
+  "id": "D24-PM",
+  "kind": "pm",
   "day": 24,
-  "title": "Day 24: Give Up Monster aa gaya!",
+  "title": "Day 24: Team vs Give Up Monster",
   "boss": "GIVE UP MONSTER",
-  "post_at": "2026-12-29T12:30:00+05:30",
+  "post_at": "2026-12-29T19:30:00+05:30",
   "status": "scheduled"
  },
  "episodes": [
@@ -500,7 +500,7 @@
    "title": "Day 24: Give Up Monster aa gaya!",
    "boss": "GIVE UP MONSTER",
    "post_at": "2026-12-29T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "missed"
   },
   {
    "id": "D24-PM",
@@ -574,6 +574,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-29T18:07:07+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
   {
    "t": "2026-12-29T08:29:06+05:30",
    "level": "warn",
@@ -868,11 +873,6 @@
    "t": "2026-12-23T20:29:17+05:30",
    "level": "info",
    "msg": "Making episode D18-PM (Day 18: Team vs Ghamand Monster)"
-  },
-  {
-   "t": "2026-12-23T19:47:03+05:30",
-   "level": "warn",
-   "msg": "D18-PM: Instagram not connected - video saved for manual posting"
   }
  ]
 }
