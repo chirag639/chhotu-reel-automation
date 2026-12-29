@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:43:23+05:30",
+ "updated": "2026-12-30T02:44:23+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -579,6 +579,11 @@
  "total_episodes": 54,
  "log": [
   {
+   "t": "2026-12-30T02:44:23+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
    "t": "2026-12-30T02:43:21+05:30",
    "level": "info",
    "msg": "No episode due right now."
@@ -872,11 +877,6 @@
    "t": "2026-12-24T19:49:12+05:30",
    "level": "info",
    "msg": "D19-PM video ready (28.55s)"
-  },
-  {
-   "t": "2026-12-24T19:48:23+05:30",
-   "level": "info",
-   "msg": "Making episode D19-PM (Day 19: Team vs Boriyat Monster)"
   }
  ]
 }
