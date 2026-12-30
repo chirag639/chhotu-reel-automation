@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:13:14+05:30",
+ "updated": "2026-12-30T17:25:08+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,12 +11,12 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D25-AM",
-  "kind": "am",
+  "id": "D25-PM",
+  "kind": "pm",
   "day": 25,
-  "title": "Day 25: Confusion Monster aa gaya!",
+  "title": "Day 25: Team vs Confusion Monster",
   "boss": "CONFUSION MONSTER",
-  "post_at": "2026-12-30T12:30:00+05:30",
+  "post_at": "2026-12-30T19:30:00+05:30",
   "status": "scheduled"
  },
  "episodes": [
@@ -522,7 +522,7 @@
    "title": "Day 25: Confusion Monster aa gaya!",
    "boss": "CONFUSION MONSTER",
    "post_at": "2026-12-30T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "missed"
   },
   {
    "id": "D25-PM",
@@ -578,6 +578,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-30T17:25:08+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
   {
    "t": "2026-12-30T08:13:14+05:30",
    "level": "warn",
@@ -872,11 +877,6 @@
    "t": "2026-12-24T20:26:14+05:30",
    "level": "info",
    "msg": "Making episode D19-PM (Day 19: Team vs Boriyat Monster)"
-  },
-  {
-   "t": "2026-12-24T19:49:13+05:30",
-   "level": "warn",
-   "msg": "D19-PM: Instagram not connected - video saved for manual posting"
   }
  ]
 }
