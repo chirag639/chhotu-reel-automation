@@ -293,7 +293,7 @@
   },
   "D25-PM": {
    "kind": "pm",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-30T20:49:47+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D25-PM.mp4",
@@ -1458,6 +1458,11 @@
    "t": "2026-12-30T20:49:47+05:30",
    "level": "info",
    "msg": "Making episode D25-PM (Day 25: Team vs Confusion Monster)"
+  },
+  {
+   "t": "2026-12-30T20:50:26+05:30",
+   "level": "info",
+   "msg": "D25-PM video ready (28.8s)"
   }
  ],
  "blocklist": []
