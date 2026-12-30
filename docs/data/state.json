@@ -293,8 +293,8 @@
   },
   "D25-PM": {
    "kind": "pm",
-   "status": "ready",
-   "started": "2026-12-30T20:10:11+05:30",
+   "status": "rendering",
+   "started": "2026-12-30T20:49:47+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D25-PM.mp4",
    "thumb": "thumbs/D25-PM.jpg",
@@ -1453,6 +1453,11 @@
    "t": "2026-12-30T20:11:35+05:30",
    "level": "warn",
    "msg": "D25-PM: Instagram not connected - video saved for manual posting"
+  },
+  {
+   "t": "2026-12-30T20:49:47+05:30",
+   "level": "info",
+   "msg": "Making episode D25-PM (Day 25: Team vs Confusion Monster)"
   }
  ],
  "blocklist": []
