@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:10:11+05:30",
+ "updated": "2026-12-30T20:11:33+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -531,7 +531,11 @@
    "title": "Day 25: Team vs Confusion Monster",
    "boss": "CONFUSION MONSTER",
    "post_at": "2026-12-30T19:30:00+05:30",
-   "status": "rendering"
+   "status": "ready",
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D25-PM.mp4",
+   "thumb": "thumbs/D25-PM.jpg",
+   "duration": 28.8,
+   "names": []
   },
   {
    "id": "D26-AM",
@@ -578,6 +582,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-30T20:11:33+05:30",
+   "level": "info",
+   "msg": "D25-PM video ready (28.8s)"
+  },
   {
    "t": "2026-12-30T20:10:11+05:30",
    "level": "info",
@@ -872,11 +881,6 @@
    "t": "2026-12-24T20:27:02+05:30",
    "level": "warn",
    "msg": "D19-PM: Instagram not connected - video saved for manual posting"
-  },
-  {
-   "t": "2026-12-24T20:27:01+05:30",
-   "level": "info",
-   "msg": "D19-PM video ready (28.55s)"
   }
  ]
 }
