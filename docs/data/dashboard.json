@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:26:07+05:30",
+ "updated": "2027-01-01T02:26:50+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -566,7 +566,7 @@
    "title": "1 January: GATE OPEN!",
    "boss": "",
    "post_at": "2027-01-01T00:00:00+05:30",
-   "status": "rendering",
+   "status": "ready",
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/FINALE.mp4",
    "thumb": "thumbs/FINALE.jpg",
    "duration": 25.83,
@@ -590,6 +590,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2027-01-01T02:26:50+05:30",
+   "level": "info",
+   "msg": "FINALE video ready (25.83s)"
+  },
   {
    "t": "2027-01-01T02:26:07+05:30",
    "level": "info",
@@ -884,11 +889,6 @@
    "t": "2026-12-26T19:10:29+05:30",
    "level": "warn",
    "msg": "D21-PM: Instagram not connected - video saved for manual posting"
-  },
-  {
-   "t": "2026-12-26T19:10:27+05:30",
-   "level": "info",
-   "msg": "D21-PM video ready (28.1s)"
   }
  ]
 }
