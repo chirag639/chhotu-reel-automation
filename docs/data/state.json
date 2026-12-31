@@ -320,8 +320,8 @@
   },
   "FINALE": {
    "kind": "finale",
-   "status": "ready",
-   "started": "2027-01-01T02:11:57+05:30",
+   "status": "rendering",
+   "started": "2027-01-01T02:26:07+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/FINALE.mp4",
    "thumb": "thumbs/FINALE.jpg",
@@ -1570,6 +1570,11 @@
    "t": "2027-01-01T02:12:55+05:30",
    "level": "warn",
    "msg": "FINALE: Instagram not connected - video saved for manual posting"
+  },
+  {
+   "t": "2027-01-01T02:26:07+05:30",
+   "level": "info",
+   "msg": "Making episode FINALE (1 January: GATE OPEN!)"
   }
  ],
  "blocklist": []
