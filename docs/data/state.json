@@ -305,9 +305,15 @@
   },
   "D26-PM": {
    "kind": "pm",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-31T20:27:35+05:30",
-   "error": null
+   "error": null,
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D26-PM.mp4",
+   "thumb": "thumbs/D26-PM.jpg",
+   "duration": 26.09,
+   "caption": "DAY 26 | MAHA AALAS KING vs TEAM CHHOTU ⚔️\n\n\n🗝️ Chaabi 26/26 | 👾 0 monsters baaki\n💬 COMMENT mein apna username likho — agli video mein tumhara naam aayega!\n\n#ChhotuVsMonsters #1january #newyear2027 #animation #cartoon #hindi #reels #trending #motivation",
+   "names": [],
+   "top": null
   }
  },
  "users": {},
@@ -1504,6 +1510,11 @@
    "t": "2026-12-31T20:27:35+05:30",
    "level": "info",
    "msg": "Making episode D26-PM (Day 26: Team vs Maha Aalas King)"
+  },
+  {
+   "t": "2026-12-31T20:28:38+05:30",
+   "level": "info",
+   "msg": "D26-PM video ready (26.09s)"
   }
  ],
  "blocklist": []
