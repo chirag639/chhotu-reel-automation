@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:55:00+05:30",
+ "updated": "2027-01-01T05:09:11+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -591,6 +591,11 @@
  "total_episodes": 54,
  "log": [
   {
+   "t": "2027-01-01T05:09:11+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
    "t": "2027-01-01T04:54:58+05:30",
    "level": "info",
    "msg": "No episode due right now."
@@ -884,11 +889,6 @@
    "t": "2026-12-26T19:48:12+05:30",
    "level": "warn",
    "msg": "D21-PM: Instagram not connected - video saved for manual posting"
-  },
-  {
-   "t": "2026-12-26T19:48:10+05:30",
-   "level": "info",
-   "msg": "D21-PM video ready (28.1s)"
   }
  ]
 }
