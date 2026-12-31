@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:25:19+05:30",
+ "updated": "2027-01-01T02:11:57+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,12 +11,12 @@
  },
  "followers_history": [],
  "next": {
-  "id": "FINALE",
-  "kind": "finale",
+  "id": "THANKS",
+  "kind": "thanks",
   "day": 27,
-  "title": "1 January: GATE OPEN!",
+  "title": "Team Chhotu Hall of Fame",
   "boss": "",
-  "post_at": "2027-01-01T00:00:00+05:30",
+  "post_at": "2027-01-01T12:30:00+05:30",
   "status": "scheduled"
  },
  "episodes": [
@@ -566,7 +566,7 @@
    "title": "1 January: GATE OPEN!",
    "boss": "",
    "post_at": "2027-01-01T00:00:00+05:30",
-   "status": "scheduled"
+   "status": "rendering"
   },
   {
    "id": "THANKS",
@@ -586,6 +586,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2027-01-01T02:11:57+05:30",
+   "level": "info",
+   "msg": "Making episode FINALE (1 January: GATE OPEN!)"
+  },
   {
    "t": "2026-12-31T23:25:19+05:30",
    "level": "warn",
@@ -878,11 +883,6 @@
   },
   {
    "t": "2026-12-26T11:27:21+05:30",
-   "level": "warn",
-   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
-  },
-  {
-   "t": "2026-12-26T05:32:16+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }

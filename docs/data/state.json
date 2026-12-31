@@ -317,6 +317,12 @@
   },
   "D26-AM": {
    "status": "missed"
+  },
+  "FINALE": {
+   "kind": "finale",
+   "status": "rendering",
+   "started": "2027-01-01T02:11:57+05:30",
+   "error": null
   }
  },
  "users": {},
@@ -1543,6 +1549,11 @@
    "t": "2026-12-31T23:25:19+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
+   "t": "2027-01-01T02:11:57+05:30",
+   "level": "info",
+   "msg": "Making episode FINALE (1 January: GATE OPEN!)"
   }
  ],
  "blocklist": []
