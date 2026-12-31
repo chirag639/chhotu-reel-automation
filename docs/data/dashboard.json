@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:58:53+05:30",
+ "updated": "2026-12-31T20:59:27+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -553,7 +553,7 @@
    "title": "Day 26: Team vs Maha Aalas King",
    "boss": "MAHA AALAS KING",
    "post_at": "2026-12-31T19:30:00+05:30",
-   "status": "rendering",
+   "status": "ready",
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D26-PM.mp4",
    "thumb": "thumbs/D26-PM.jpg",
    "duration": 26.09,
@@ -586,6 +586,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-31T20:59:27+05:30",
+   "level": "info",
+   "msg": "D26-PM video ready (26.09s)"
+  },
   {
    "t": "2026-12-31T20:58:53+05:30",
    "level": "info",
@@ -878,11 +883,6 @@
   },
   {
    "t": "2026-12-26T01:20:44+05:30",
-   "level": "info",
-   "msg": "No episode due right now."
-  },
-  {
-   "t": "2026-12-26T00:58:16+05:30",
    "level": "info",
    "msg": "No episode due right now."
   }

@@ -305,7 +305,7 @@
   },
   "D26-PM": {
    "kind": "pm",
-   "status": "rendering",
+   "status": "ready",
    "started": "2026-12-31T20:58:53+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D26-PM.mp4",
@@ -1525,6 +1525,11 @@
    "t": "2026-12-31T20:58:53+05:30",
    "level": "info",
    "msg": "Making episode D26-PM (Day 26: Team vs Maha Aalas King)"
+  },
+  {
+   "t": "2026-12-31T20:59:27+05:30",
+   "level": "info",
+   "msg": "D26-PM video ready (26.09s)"
   }
  ],
  "blocklist": []
