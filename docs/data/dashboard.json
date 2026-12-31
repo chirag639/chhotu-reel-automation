@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:59:08+05:30",
+ "updated": "2026-12-31T20:27:35+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -11,12 +11,12 @@
  },
  "followers_history": [],
  "next": {
-  "id": "D26-PM",
-  "kind": "pm",
-  "day": 26,
-  "title": "Day 26: Team vs Maha Aalas King",
-  "boss": "MAHA AALAS KING",
-  "post_at": "2026-12-31T19:30:00+05:30",
+  "id": "FINALE",
+  "kind": "finale",
+  "day": 27,
+  "title": "1 January: GATE OPEN!",
+  "boss": "",
+  "post_at": "2027-01-01T00:00:00+05:30",
   "status": "scheduled"
  },
  "episodes": [
@@ -553,7 +553,7 @@
    "title": "Day 26: Team vs Maha Aalas King",
    "boss": "MAHA AALAS KING",
    "post_at": "2026-12-31T19:30:00+05:30",
-   "status": "scheduled"
+   "status": "rendering"
   },
   {
    "id": "FINALE",
@@ -582,6 +582,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2026-12-31T20:27:35+05:30",
+   "level": "info",
+   "msg": "Making episode D26-PM (Day 26: Team vs Maha Aalas King)"
+  },
   {
    "t": "2026-12-31T14:59:08+05:30",
    "level": "warn",
@@ -876,11 +881,6 @@
    "t": "2026-12-25T20:24:31+05:30",
    "level": "info",
    "msg": "Making episode D20-PM (Day 20: Team vs Distraction Monster)"
-  },
-  {
-   "t": "2026-12-25T19:45:49+05:30",
-   "level": "warn",
-   "msg": "D20-PM: Instagram not connected - video saved for manual posting"
   }
  ]
 }
