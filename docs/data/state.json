@@ -314,6 +314,9 @@
    "caption": "DAY 26 | MAHA AALAS KING vs TEAM CHHOTU ⚔️\n\n\n🗝️ Chaabi 26/26 | 👾 0 monsters baaki\n💬 COMMENT mein apna username likho — agli video mein tumhara naam aayega!\n\n#ChhotuVsMonsters #1january #newyear2027 #animation #cartoon #hindi #reels #trending #motivation",
    "names": [],
    "top": null
+  },
+  "D26-AM": {
+   "status": "missed"
   }
  },
  "users": {},
@@ -1535,6 +1538,11 @@
    "t": "2026-12-31T20:59:28+05:30",
    "level": "warn",
    "msg": "D26-PM: Instagram not connected - video saved for manual posting"
+  },
+  {
+   "t": "2026-12-31T23:25:19+05:30",
+   "level": "warn",
+   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
  ],
  "blocklist": []
