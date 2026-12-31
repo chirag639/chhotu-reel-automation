@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:12:53+05:30",
+ "updated": "2027-01-01T02:12:55+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -591,6 +591,11 @@
  "total_episodes": 54,
  "log": [
   {
+   "t": "2027-01-01T02:12:55+05:30",
+   "level": "warn",
+   "msg": "FINALE: Instagram not connected - video saved for manual posting"
+  },
+  {
    "t": "2027-01-01T02:12:53+05:30",
    "level": "info",
    "msg": "FINALE video ready (25.83s)"
@@ -884,11 +889,6 @@
    "t": "2026-12-26T19:09:42+05:30",
    "level": "info",
    "msg": "Making episode D21-PM (Day 21: Team vs Jalan Monster)"
-  },
-  {
-   "t": "2026-12-26T18:40:21+05:30",
-   "level": "warn",
-   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
  ]
 }

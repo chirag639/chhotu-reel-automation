@@ -1565,6 +1565,11 @@
    "t": "2027-01-01T02:12:53+05:30",
    "level": "info",
    "msg": "FINALE video ready (25.83s)"
+  },
+  {
+   "t": "2027-01-01T02:12:55+05:30",
+   "level": "warn",
+   "msg": "FINALE: Instagram not connected - video saved for manual posting"
   }
  ],
  "blocklist": []
