@@ -305,8 +305,8 @@
   },
   "D26-PM": {
    "kind": "pm",
-   "status": "ready",
-   "started": "2026-12-31T20:27:35+05:30",
+   "status": "rendering",
+   "started": "2026-12-31T20:58:53+05:30",
    "error": null,
    "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/D26-PM.mp4",
    "thumb": "thumbs/D26-PM.jpg",
@@ -1520,6 +1520,11 @@
    "t": "2026-12-31T20:28:40+05:30",
    "level": "warn",
    "msg": "D26-PM: Instagram not connected - video saved for manual posting"
+  },
+  {
+   "t": "2026-12-31T20:58:53+05:30",
+   "level": "info",
+   "msg": "Making episode D26-PM (Day 26: Team vs Maha Aalas King)"
   }
  ],
  "blocklist": []
