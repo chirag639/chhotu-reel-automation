@@ -320,9 +320,15 @@
   },
   "FINALE": {
    "kind": "finale",
-   "status": "rendering",
+   "status": "ready",
    "started": "2027-01-01T02:11:57+05:30",
-   "error": null
+   "error": null,
+   "video_url": "https://github.com/chirag639/chhotu-reel-automation/releases/download/videos/FINALE.mp4",
+   "thumb": "thumbs/FINALE.jpg",
+   "duration": 25.83,
+   "caption": "🎆 1 JANUARY — GATE OPEN! 🎆\n\n26 din, 26 monsters, 26 chaabi ke tukde... aur TEAM CHHOTU jeet gayi! 🛡️\n\nHAPPY NEW YEAR 2027! 💬 Comment karo — agla season aa raha hai!\n\n#ChhotuVsMonsters #happynewyear #newyear2027 #1january #animation #cartoon #hindi #reels #trending",
+   "names": [],
+   "top": null
   }
  },
  "users": {},
@@ -1554,6 +1560,11 @@
    "t": "2027-01-01T02:11:57+05:30",
    "level": "info",
    "msg": "Making episode FINALE (1 January: GATE OPEN!)"
+  },
+  {
+   "t": "2027-01-01T02:12:53+05:30",
+   "level": "info",
+   "msg": "FINALE video ready (25.83s)"
   }
  ],
  "blocklist": []
