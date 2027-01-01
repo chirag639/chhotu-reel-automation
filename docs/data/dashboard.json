@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:30:49+05:30",
+ "updated": "2027-01-02T02:51:07+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -583,6 +583,11 @@
  "total_episodes": 54,
  "log": [
   {
+   "t": "2027-01-02T02:51:07+05:30",
+   "level": "info",
+   "msg": "No episode due right now."
+  },
+  {
    "t": "2027-01-02T02:30:48+05:30",
    "level": "info",
    "msg": "No episode due right now."
@@ -876,11 +881,6 @@
    "t": "2026-12-27T19:24:23+05:30",
    "level": "info",
    "msg": "Making episode D22-PM (Day 22: Team vs Bhulakkad Monster)"
-  },
-  {
-   "t": "2026-12-27T18:53:36+05:30",
-   "level": "warn",
-   "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
   }
  ]
 }
