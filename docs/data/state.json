@@ -329,6 +329,9 @@
    "caption": "🎆 1 JANUARY — GATE OPEN! 🎆\n\n26 din, 26 monsters, 26 chaabi ke tukde... aur TEAM CHHOTU jeet gayi! 🛡️\n\nHAPPY NEW YEAR 2027! 💬 Comment karo — agla season aa raha hai!\n\n#ChhotuVsMonsters #happynewyear #newyear2027 #1january #animation #cartoon #hindi #reels #trending",
    "names": [],
    "top": null
+  },
+  "THANKS": {
+   "status": "missed"
   }
  },
  "users": {},
@@ -1605,6 +1608,11 @@
    "t": "2027-01-01T12:28:55+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
+  },
+  {
+   "t": "2027-01-01T20:49:21+05:30",
+   "level": "info",
+   "msg": "No episode due right now."
   }
  ],
  "blocklist": []

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:28:55+05:30",
+ "updated": "2027-01-01T20:49:21+05:30",
  "repo": "chirag639/chhotu-reel-automation",
  "tag": "#ChhotuVsMonsters",
  "slots": [
@@ -10,15 +10,7 @@
   "connected": false
  },
  "followers_history": [],
- "next": {
-  "id": "THANKS",
-  "kind": "thanks",
-  "day": 27,
-  "title": "Team Chhotu Hall of Fame",
-  "boss": "",
-  "post_at": "2027-01-01T12:30:00+05:30",
-  "status": "scheduled"
- },
+ "next": null,
  "episodes": [
   {
    "id": "D01-AM",
@@ -579,7 +571,7 @@
    "title": "Team Chhotu Hall of Fame",
    "boss": "",
    "post_at": "2027-01-01T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "missed"
   }
  ],
  "team": [],
@@ -590,6 +582,11 @@
  "posted": 0,
  "total_episodes": 54,
  "log": [
+  {
+   "t": "2027-01-01T20:49:21+05:30",
+   "level": "info",
+   "msg": "No episode due right now."
+  },
   {
    "t": "2027-01-01T12:28:55+05:30",
    "level": "warn",
@@ -884,11 +881,6 @@
    "t": "2026-12-27T00:24:08+05:30",
    "level": "warn",
    "msg": "Instagram not connected yet (add IG_ACCESS_TOKEN secret) - skipping comment sync"
-  },
-  {
-   "t": "2026-12-27T00:22:21+05:30",
-   "level": "info",
-   "msg": "No episode due right now."
   }
  ]
 }
